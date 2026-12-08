@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — Non-sticky header
+
+- Reverted the header to scroll away with the page instead of staying pinned to the top, and restored the original full **"Hide header"** button with the floating **"Show header"** control on every screen size.
+- Returned in-page anchor offsets and the TOC to the normal page flow now that the header no longer overlays content. Bumped `VERSION` to `commonplace-v15`.
+
 ## 2026-12-08 — Vibrant theme + working reader controls + OpenDyslexic
 
 - Rebuilt the visual theme: gradient-mesh background, glass sticky header with a logo mark, rounded card-based journal list, gradient hero, coloured course/venue cards, modern callouts, stats, routes and TOC. Light and dark palettes both updated.
