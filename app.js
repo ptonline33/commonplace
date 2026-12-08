@@ -121,10 +121,13 @@ function renderBlocks(blocks) {
 }
 
 function renderVenue(v) {
-  const facts = [
-    ["Where", v.address], ["Hours", v.hours], ["Table rate", v.rate],
-    ["Getting there", v.transit], ["Parking", v.parking], ["Best for", v.bestFor]
-  ].filter((f) => f[1]);
+  const facts = (Array.isArray(v.facts) && v.facts.length
+    ? v.facts.map((f) => [f.label, f.value])
+    : [
+        ["Where", v.address], ["Hours", v.hours], ["Table rate", v.rate],
+        ["Getting there", v.transit], ["Parking", v.parking], ["Best for", v.bestFor]
+      ]
+  ).filter((f) => f[1]);
   return `<section class="venue" id="${esc(v.id || "")}" style="--v:${esc(v.c1 || "#b23a2b")}">
     <div class="venue-top">
       <div class="venue-num">${esc(v.num || "Stop")}</div>

@@ -1,0 +1,339 @@
+{
+  "slug": "sauna-cold-plunge-markham-richmond-hill",
+  "title": "Heat, Cold, Repeat: A Weekly Sauna & Cold-Plunge Guide to Markham and Richmond Hill",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Contrast therapy - moving between a hot sauna and a cold plunge - is the closest thing to a cheat code for recovery, mood and sleep. The hard part is not the concept. It is finding a place nearby that you will actually go back to every week. This is a practical guide to the rooms in **Markham and Richmond Hill**: what each one is really like, what it costs, and whether anyone will walk you through your first visit."
+    },
+    {
+      "type": "p",
+      "text": "I wrote this after looking for the same thing: one weekly sauna-and-cold session within a short drive of home. The information is scattered across spa websites, booking pages and year-old Reddit threads, and almost none of it tells you the one thing a first-timer needs to know - **will someone show me what to do?** So here is the whole picture, researched from the venues' own published details as of December 2026."
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "icon": "!",
+      "title": "Call before you commit",
+      "text": "Prices, hours and drop-in availability change, especially around holidays. Everything below comes from the venues' own sites and published listings, but a 30-second phone call before a long drive is always worth it."
+    },
+    {
+      "type": "h2",
+      "id": "how-contrast-works",
+      "text": "How contrast therapy actually works"
+    },
+    {
+      "type": "p",
+      "text": "Heat opens your blood vessels; cold closes them. Moving between the two pumps blood through tissue faster than either one alone, which is why athletes alternate sauna and plunge. You do not need to be an athlete to benefit. The usual routine is simple and short."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Heat for 10-15 minutes.** Sit in the sauna until you are properly warm and starting to sweat - not until you feel light-headed.",
+        "**Rinse or cool down briefly.** A quick shower between rounds keeps the plunge clean and gives your body a moment to adjust.",
+        "**Plunge for 30 seconds to 3 minutes.** Start with 30 seconds. Build up over a few weeks. Breathe slowly; do not fight the cold.",
+        "**Repeat 2-3 rounds.** Most people are done inside 30 minutes. More is not better.",
+        "**Rest and hydrate.** Sit in the lounge, drink water or tea, and let your body come back to normal before driving."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "icon": "✓",
+      "title": "Thirty seconds is a real first plunge",
+      "text": "You do not have to endure three minutes on day one. Get in, breathe, get out. Consistency beats duration - the people who benefit most are the ones who come back next week."
+    },
+    {
+      "type": "h2",
+      "id": "what-it-costs",
+      "text": "What a weekly habit costs"
+    },
+    {
+      "type": "p",
+      "text": "The price range is wider than you would expect. A drop-in at a recovery clinic can cost less than a single 60-minute private contrast session, and a ten-visit pass can bring a full bathhouse down to about $55 a visit. The numbers below are the ones worth knowing before you pick a place."
+    },
+    {
+      "type": "stats",
+      "items": [
+        { "value": "$30", "label": "cheapest 30-min drop-in (Revibe)" },
+        { "value": "$55", "label": "Banya per visit on a 10-pass" },
+        { "value": "$80", "label": "private 60-min Fire & Ice room" },
+        { "value": "$75.95", "label": "Go Place all-day pass" }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "the-guide",
+      "text": "The rooms, in order of weekly value"
+    },
+    {
+      "type": "p",
+      "text": "Six places, each doing a slightly different job. Two are clinics with staff who guide you; three are bathhouses you navigate yourself; one is a private room you book by the hour."
+    },
+    {
+      "type": "venue",
+      "id": "banya",
+      "num": "01",
+      "name": "Banya No. 2",
+      "area": "Richmond Hill",
+      "badge": "Best weekly value",
+      "c1": "#b23a2b",
+      "vibe": "A traditional Slavic bathhouse built around the hot-cold cycle: a wood-fired banya, a Finnish sauna, a Turkish hammam, a steam room, a salt room and a cold plunge pool, plus a kitchen and a tea room. It is a full evening out, not a quick session - and at $55 a visit on the ten-pass, it is the best value on this list.",
+      "facts": [
+        { "label": "Where", "value": "13110 Yonge St, Unit 1, Richmond Hill" },
+        { "label": "Hours", "value": "Tue-Fri 4-11:30pm; Sat 12-11:30pm; Sun 12-11pm; Mon closed" },
+        { "label": "Drop-in", "value": "$65" },
+        { "label": "10-visit pass", "value": "$550 ($55 per visit)" },
+        { "label": "Guided?", "value": "Self-directed; book a parenie treatment for a master-led ritual" },
+        { "label": "Best for", "value": "A weekly ritual and the lowest per-visit price" }
+      ],
+      "tip": "Go on a weeknight. If you want the full guided experience, book a parenie (venik) treatment - a banya master works the heat and the leaf whisking for you, then you take the plunge.",
+      "links": [
+        { "label": "banyarichmondhill.ca", "url": "https://banyarichmondhill.ca/" },
+        { "label": "Cold-plunge listing", "url": "https://mylocalcoldplunge.ca/locations/banya-richmond-hill/" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "float-valley",
+      "num": "02",
+      "name": "Float Valley",
+      "area": "Markham",
+      "badge": "Best private room",
+      "c1": "#b23a2b",
+      "vibe": "One private, locking room with a traditional sauna around 90C, a cold plunge between 3 and 10C, and red-light panels. You move between heat and cold at your own pace, with no strangers and no clock except the 60 minutes you booked. It is the cleanest, quietest option here.",
+      "facts": [
+        { "label": "Where", "value": "5261 Hwy 7 East, Unit C102, Markham" },
+        { "label": "Hours", "value": "Tue 12-9:30pm; Wed-Mon 10am-9:30pm" },
+        { "label": "Session", "value": "$80 for 60 min of Fire & Ice" },
+        { "label": "Intro", "value": "$99 for float + Fire & Ice + EE System ($260 value)" },
+        { "label": "Guided?", "value": "Tour plus orientation video; arrive 15 min early" },
+        { "label": "Best for", "value": "Privacy and first-timers who want a walkthrough" }
+      ],
+      "tip": "Do the Ultimate Intro once. It bundles a float, Fire & Ice and the EE System for less than the price of two Fire & Ice sessions.",
+      "links": [
+        { "label": "floatvalley.com", "url": "https://floatvalley.com/fire-and-ice.html" },
+        { "label": "First visit", "url": "https://floatvalley.com/first-visit.html" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "revibe",
+      "num": "03",
+      "name": "Revibe",
+      "area": "Markham",
+      "badge": "Cheapest + guided",
+      "c1": "#b23a2b",
+      "vibe": "A recovery clinic, not a bathhouse: infrared sauna, cold plunge, showers and towels, with staff who guide your first plunge and coach the breathing. At $30 for a 30-minute session, it is the least expensive way to make this a weekly habit - and the most hands-on.",
+      "facts": [
+        { "label": "Where", "value": "220 Torbay Rd, Markham" },
+        { "label": "Hours", "value": "Tue & Thu 9am-8pm; Wed 12-9pm; Fri-Mon 3-8pm" },
+        { "label": "Drop-in", "value": "$30 for a 30-min session" },
+        { "label": "Membership", "value": "$79/mo for 8 sessions (6-month term); $99 month-to-month; unlimited from $99" },
+        { "label": "Guided?", "value": "Yes - your first plunge is guided" },
+        { "label": "Best for", "value": "A cheap, coached weekly habit" }
+      ],
+      "tip": "Tuesday and Thursday are the long days. A weekday evening is the quietest slot, and three drop-ins already cost more than a month of membership.",
+      "links": [
+        { "label": "revibeto.com/cold-plunge", "url": "https://revibeto.com/cold-plunge/" },
+        { "label": "Memberships", "url": "https://revibeto.com/memberships/" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "steamul",
+      "num": "04",
+      "name": "Steamul Sauna",
+      "area": "Richmond Hill",
+      "badge": "Old-school banya",
+      "c1": "#b23a2b",
+      "vibe": "Wood-burning sauna rooms, a cold plunge pool, steam and a homestyle restaurant. This is a big, social, Eastern-European-style spa that rewards a long stay - the kind of place where you eat, sweat, plunge and repeat.",
+      "facts": [
+        { "label": "Where", "value": "9688 Leslie St, Richmond Hill" },
+        { "label": "Hours", "value": "Daily - confirm current hours by phone" },
+        { "label": "Admission", "value": "About $47-53 plus HST, weekday/weekend (confirm)" },
+        { "label": "Guided?", "value": "Self-directed" },
+        { "label": "Best for", "value": "A social, all-day sauna with food on site" }
+      ],
+      "tip": "Pricing varies by day and location, so call ahead for the Richmond Hill admission rate before you go.",
+      "links": [
+        { "label": "steamulsauna.com", "url": "https://steamulsauna.com/" },
+        { "label": "Cold plunge pool", "url": "https://steamulsauna.com/cold-water-pool/" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "club-delite",
+      "num": "05",
+      "name": "Club D'Elite",
+      "area": "Richmond Hill",
+      "badge": "Best spa day",
+      "c1": "#b23a2b",
+      "vibe": "A thermal spa with sauna, steam room, hot whirlpool and cold plunge, plus a lounge and all-you-can-eat food and drinks. It is built for a slow afternoon rather than a 30-minute recovery hit - closer to a treat day than a routine.",
+      "facts": [
+        { "label": "Where", "value": "1550 16th Ave, Richmond Hill" },
+        { "label": "Package", "value": "$79 water therapy: sauna, steam, whirlpool, cold plunge, lounge and food" },
+        { "label": "Discount", "value": "20% off admission on weekdays" },
+        { "label": "Guided?", "value": "Self-directed" },
+        { "label": "Best for", "value": "A treat-day with food included" }
+      ],
+      "tip": "Weekday admission is 20% off - the same circuit for less, and a much quieter room.",
+      "links": [
+        { "label": "clubdelite.com", "url": "https://clubdelite.com/markham-spa" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "go-place",
+      "num": "06",
+      "name": "Go Place",
+      "area": "Markham",
+      "badge": "Biggest facility",
+      "c1": "#b23a2b",
+      "vibe": "A 24-hour Asian-style bathhouse with seven themed sauna rooms, steam, jacuzzis, a cold plunge in each change room, a gym and restaurants. You could lose an entire day here - and at 2 a.m., you would not be the only one.",
+      "facts": [
+        { "label": "Where", "value": "3275 Hwy 7, Unit 2, Markham" },
+        { "label": "Hours", "value": "Open 24 hours" },
+        { "label": "Admission", "value": "$75.95 day pass; $620 for 10 tickets" },
+        { "label": "Guided?", "value": "Self-directed, with staff at each station" },
+        { "label": "Best for", "value": "Variety and late-night visits" }
+      ],
+      "tip": "The 10-ticket book works out to about $62 a visit - worth it if you go weekly.",
+      "links": [
+        { "label": "goplace.com", "url": "https://www.goplace.com/" },
+        { "label": "Booking", "url": "https://booking.goplace.com/" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "meta-therapy",
+      "num": "07",
+      "name": "Meta Therapy Recovery Room",
+      "area": "Markham",
+      "badge": "Clinical recovery",
+      "c1": "#b23a2b",
+      "vibe": "A physiotherapy clinic's Recovery Room: medical infrared sauna, cold plunge and red-light therapy in a small, quiet space. Less spa, more treatment - the right pick if you are pairing cold exposure with rehab or a sore back.",
+      "facts": [
+        { "label": "Where", "value": "112-50 McIntosh Dr, Markham" },
+        { "label": "Booking", "value": "By appointment" },
+        { "label": "Pricing", "value": "Session packages - call for current rates" },
+        { "label": "Guided?", "value": "Staff-supervised" },
+        { "label": "Best for", "value": "Pairing with physio or rehab" }
+      ],
+      "tip": "Ask about the 20-minute cold-plunge intro if you have never plunged before.",
+      "links": [
+        { "label": "meta-therapy.ca", "url": "https://www.meta-therapy.ca/sauna-cold-plunge" },
+        { "label": "Locations", "url": "https://www.meta-therapy.ca/locations" }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "walkthrough",
+      "text": "Will someone walk me through it?"
+    },
+    {
+      "type": "p",
+      "text": "This is the question that decides a first visit. The short answer: **two places guide you, one tours you, and the rest leave you to it.** Here is exactly what to expect at each."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Revibe - fully guided.** The team walks your first plunge, explains the contrast rounds and coaches your breathing. Best choice if you are nervous.",
+        "**Float Valley - tour plus orientation.** You watch a video before arriving, then get a tour and a private room that locks from the inside. Staff are nearby but you run the session yourself.",
+        "**Banya No. 2 - self-directed.** Front desk explains the layout, but you move between rooms on your own. Book a parenie treatment if you want a master to guide the ritual.",
+        "**Steamul, Club D'Elite, Go Place - self-directed.** Staff point you around and answer questions; there is no formal guided session.",
+        "**Meta Therapy - staff-supervised.** Clinical, appointment-based, and used to first-timers."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "icon": "i",
+      "title": "Say it's your first time",
+      "text": "Every venue on this list will take a couple of minutes at the front desk to explain the rooms, the towels and the etiquette. Calling ahead and saying \"it's my first visit\" is the single easiest way to get a walkthrough."
+    },
+    {
+      "type": "h2",
+      "id": "first-timer",
+      "text": "A first-timer's protocol"
+    },
+    {
+      "type": "p",
+      "text": "If you are going alone for the first time, keep it simple. One heat round, one short plunge, and home. You can add rounds next week."
+    },
+    {
+      "type": "checklist",
+      "items": [
+        "Swimwear - most places require it in mixed areas; some bathhouses are single-gender and clothing-optional",
+        "Flip-flops or sandals for the wet floors",
+        "A water bottle - heat and cold both dehydrate you",
+        "A towel, unless the venue provides one (Float Valley and Revibe do)",
+        "A lock or a plan for your phone and wallet",
+        "No alcohol before, and nothing heavy to eat in the hour before",
+        "A ride home if you are trying a long bathhouse session for the first time"
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "etiquette",
+      "text": "The unwritten rules"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Shower before you get in.** Every pool, sauna and plunge expects it.",
+        "**Sit on a towel** in the sauna, and never put bare skin on the wood.",
+        "**Hats are normal in a banya.** The felt or wool hat is not a costume - it keeps your head from overheating.",
+        "**Keep it quiet.** These are rest spaces, not gyms. Phones stay in the locker.",
+        "**Listen to your body.** Dizziness, nausea or a pounding heart means get out, sit down and drink water.",
+        "**Cold water is not for everyone.** If you have a heart condition, are pregnant, or have uncontrolled blood pressure, talk to a doctor first."
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "which-one",
+      "text": "Which one should you pick?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Cheapest coached session, weekly:** Revibe - $30, guided, book Tuesday or Thursday.",
+        "**Private room, first-timer-friendly:** Float Valley - $99 intro, tour included.",
+        "**Best value long-term ritual:** Banya No. 2 - $550 ten-pass, $55 a visit.",
+        "**Food and a social afternoon:** Steamul or Club D'Elite.",
+        "**Variety or a late-night soak:** Go Place - 24 hours, seven saunas.",
+        "**Rehab or a clinical setting:** Meta Therapy Recovery Room."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "icon": "!",
+      "title": "The one-week test",
+      "text": "Pick the closest option, go once at an off-peak time, and see how you feel the next morning. The best venue is not the fanciest one - it is the one you will still be going to in February."
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "p",
+      "text": "That is the map. Start with the place nearest you, go once to see how the room feels, then build the habit. If a price or an hour has changed since this guide, tell me and I will update the next issue. Now go get hot, then get cold."
+    },
+    {
+      "type": "sources",
+      "title": "Sources & further reading",
+      "items": [
+        { "label": "Banya No. 2 Richmond Hill - hours, admission, facilities", "url": "https://banyarichmondhill.ca/hours-location/" },
+        { "label": "Float Valley - Fire & Ice contrast therapy", "url": "https://floatvalley.com/fire-and-ice.html" },
+        { "label": "Float Valley - first visit and pricing", "url": "https://floatvalley.com/pricing.html" },
+        { "label": "Revibe - cold plunge and contrast therapy", "url": "https://revibeto.com/cold-plunge/" },
+        { "label": "Revibe - memberships", "url": "https://revibeto.com/memberships/" },
+        { "label": "Steamul Sauna - facilities and cold plunge pool", "url": "https://steamulsauna.com/steamul-sauna-facilities/" },
+        { "label": "Club D'Elite - Markham/Richmond Hill thermal spa", "url": "https://clubdelite.com/markham-spa" },
+        { "label": "Go Place - admission and hours", "url": "https://www.goplace.com/" },
+        { "label": "Meta Therapy - Recovery Room", "url": "https://www.meta-therapy.ca/sauna-cold-plunge" },
+        { "label": "MyLocalColdPlunge - Richmond Hill and Markham directories", "url": "https://mylocalcoldplunge.ca/city/richmond-hill/" }
+      ]
+    }
+  ]
+}

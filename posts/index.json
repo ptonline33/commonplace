@@ -60,6 +60,20 @@
       "accent": ["#b23a2b"],
       "file": "posts/the-quiet-download.json",
       "published": true
+    },
+    {
+      "slug": "sauna-cold-plunge-markham-richmond-hill",
+      "issue": "05",
+      "title": "Heat, Cold, Repeat: A Weekly Sauna & Cold-Plunge Guide to Markham and Richmond Hill",
+      "dek": "Seven rooms within a short drive of home - what each one is really like, what a weekly habit costs, and the one question a first-timer needs answered: will anyone walk me through it?",
+      "kicker": "Field Guide No. 05",
+      "date": "2026-12-08",
+      "author": "Andrew",
+      "readMinutes": 11,
+      "tags": ["Field Guide", "Wellness", "Markham", "Richmond Hill"],
+      "accent": ["#b23a2b"],
+      "file": "posts/sauna-cold-plunge-markham-richmond-hill.json",
+      "published": true
     }
   ]
 }
