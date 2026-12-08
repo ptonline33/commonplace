@@ -618,3 +618,11 @@ html[data-theme="dark"] .route h3 { color: var(--accent-3); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+@media (forced-colors: active) {
+  .hero h1, .article-head h1, .prose-card h1, .article .stat-box b {
+    color: CanvasText; -webkit-text-fill-color: CanvasText; background: none;
+  }
+  .post-item, .venue, .article .callout, .route, .sources, .prose-card, .toc {
+    border: 1px solid CanvasText;
+  }
+}

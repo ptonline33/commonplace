@@ -5,7 +5,7 @@
 - Rebuilt the visual theme: gradient-mesh background, glass sticky header with a logo mark, rounded card-based journal list, gradient hero, coloured course/venue cards, modern callouts, stats, routes and TOC. Light and dark palettes both updated.
 - Fixed the header reader controls: font and text-size tools are now visible on every view, live in a sticky header, update the `Aa` preview and post excerpts, announce changes with a toast, and persist across reloads.
 - Added **OpenDyslexic** as a fifth reading font (self-hosted WOFF2, precached), with extra letter/word spacing and line height when selected.
-- Service worker now refreshes the page once when a new version takes control, and the CSS/JS URLs are versioned (`?v=11`) so a new theme loads on the first visit even when an older service worker cache is still present. Bumped `VERSION` to `commonplace-v11`.
+- Service worker now refreshes the page once when a new version takes control, and the CSS/JS URLs are versioned (`?v=12`) so a new theme loads on the first visit even when an older service worker cache is still present. Bumped `VERSION` to `commonplace-v12`.
 
 ## 2026-12-08 — Issue 06 (Kanopy Great Courses)
 
