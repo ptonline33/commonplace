@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-08 — Issue 05 (sauna & cold plunge)
+
+- Added **"Heat, Cold, Repeat: A Weekly Sauna & Cold-Plunge Guide to Markham and Richmond Hill"** (Field Guide No. 05). Seven rooms with drop-in prices, hours and facilities, an explicit answer to "will someone walk me through it?", a first-timer protocol, the unwritten etiquette and sources. The journal now has five posts.
+- Extended the `venue` block renderer to accept a custom `facts` array, falling back to the original table fields for older posts, so non-pool guides can label their own facts.
+- Registered it in `posts/index.json`, precached it in `sw.js`, and bumped `VERSION` to `commonplace-v7`.
+
 ## 2026-11-15 — Revert Issue 05 (posted to the wrong app)
 
 - Removed the "Disney+ in 3D" post and its catalog entry. It was published here by mistake; the requested destination was the **notes-app** PWA on Vercel, where the list now lives as a synced note. Bumped `VERSION` to `commonplace-v6` so installed copies drop the old precache.
