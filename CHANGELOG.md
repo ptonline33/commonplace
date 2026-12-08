@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — Issue 06 (Kanopy Great Courses)
+
+- Added **"Twenty Tickets, Four Courses: A Markham Guide to Kanopy's Great Courses"** (Field Guide No. 06). A 20-ticket monthly plan, a featured electronics/engineering track (Understanding Modern Electronics, Everyday Engineering, How to Program, structures, flight), the strongest courses in the other wings, and three ready-made four-course semesters.
+- Registered it in `posts/index.json`, precached it in `sw.js`, and bumped `VERSION` to `commonplace-v8`. The journal now has six posts.
+
 ## 2026-12-08 — Issue 05 (sauna & cold plunge)
 
 - Added **"Heat, Cold, Repeat: A Weekly Sauna & Cold-Plunge Guide to Markham and Richmond Hill"** (Field Guide No. 05). Seven rooms with drop-in prices, hours and facilities, an explicit answer to "will someone walk me through it?", a first-timer protocol, the unwritten etiquette and sources. The journal now has five posts.

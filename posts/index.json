@@ -74,6 +74,20 @@
       "accent": ["#b23a2b"],
       "file": "posts/sauna-cold-plunge-markham-richmond-hill.json",
       "published": true
+    },
+    {
+      "slug": "twenty-tickets-kanopy-great-courses-markham",
+      "issue": "06",
+      "title": "Twenty Tickets, Four Courses: A Markham Guide to Kanopy's Great Courses",
+      "dek": "A Markham library card comes with 20 Kanopy tickets a month - enough for four full university-style courses, including the electronics and engineering series most people never notice. Here is how to spend them.",
+      "kicker": "Field Guide No. 06",
+      "date": "2026-12-08",
+      "author": "Andrew",
+      "readMinutes": 9,
+      "tags": ["Field Guide", "Kanopy", "Learning", "Markham"],
+      "accent": ["#b23a2b"],
+      "file": "posts/twenty-tickets-kanopy-great-courses-markham.json",
+      "published": true
     }
   ]
 }

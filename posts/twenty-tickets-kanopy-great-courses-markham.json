@@ -1,0 +1,302 @@
+{
+  "slug": "twenty-tickets-kanopy-great-courses-markham",
+  "title": "Twenty Tickets, Four Courses: A Markham Guide to Kanopy's Great Courses",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "A Markham Public Library card gets you **20 Kanopy tickets a month**, and a full Great Course usually costs about **five** of them. That is four complete university-style courses every month - enough to run a real self-directed semester. It is also enough to finally explore the electronics and engineering series hiding in the catalog. Here is how I would spend the twenty."
+    },
+    {
+      "type": "p",
+      "text": "Kanopy's Great Courses are the Teaching Company's lecture series: 24 to 48 half-hour lectures taught by working professors, not glossy documentary hosts. Markham Public Library licenses them through [Kanopy](https://markham.kanopy.com/), your tickets refresh on the first of each month, and unused tickets do not roll over. So the goal is not to hoard them - it is to spend them well."
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "icon": "!",
+      "title": "Check the price before you press play",
+      "text": "Most Great Courses cost about **5 tickets** for a multi-week access window, but a few are 3 or 7, and the window ranges from 72 hours to 30 days. The ticket price and access length are printed next to the play button on every title page. Read them before you commit a quarter of your month."
+    },
+    {
+      "type": "h2",
+      "id": "how-20-tickets-work",
+      "text": "How 20 tickets actually spend"
+    },
+    {
+      "type": "p",
+      "text": "Think of it as a four-course semester. One course is roughly five tickets, and most courses run 24 lectures of about 30 minutes - about 12 hours of viewing. Four courses is around 48 hours a month, or a little over an hour and a half a day. That is a genuine course load, not a binge."
+    },
+    {
+      "type": "stats",
+      "items": [
+        { "value": "20", "label": "tickets per month at MPL" },
+        { "value": "~5", "label": "tickets for a full course" },
+        { "value": "4", "label": "courses per month" },
+        { "value": "~12h", "label": "viewing per course" }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "icon": "i",
+      "title": "Start early in the month",
+      "text": "Because the access window starts when you spend the tickets, a course claimed on the 28th may expire before you finish it. Claim your four courses in the first week and you will never lose one to the calendar."
+    },
+    {
+      "type": "h2",
+      "id": "electronics",
+      "text": "The electronics and engineering track"
+    },
+    {
+      "type": "p",
+      "text": "This is the part most people miss. Kanopy carries a solid engineering wing, and it is genuinely good: Richard Wolfson's electronics course is the best plain-language explanation of circuits you will find on video, and Stephen Ressler's engineering courses are built around working models rather than diagrams. Start here if you want to understand the boxes on your bench."
+    },
+    {
+      "type": "venue",
+      "id": "modern-electronics",
+      "num": "E1",
+      "name": "Understanding Modern Electronics",
+      "area": "Richard Wolfson",
+      "badge": "Start here",
+      "c1": "#b23a2b",
+      "vibe": "Twenty-four lectures that take you from Ohm's law to transistors, op-amps, oscillators and digital logic. Wolfson builds each idea on the last and keeps the maths gentle, so it works as a first electronics course and as a reference you return to. If you have ever wanted to look at a circuit board and actually understand it, this is the one.",
+      "facts": [
+        { "label": "Taught by", "value": "Richard Wolfson, Middlebury College" },
+        { "label": "Length", "value": "24 lectures, about 30 min each" },
+        { "label": "Tickets", "value": "About 5 - check the title page" },
+        { "label": "You'll learn", "value": "Voltage, current, resistance, capacitors, diodes, transistors, amplifiers, digital logic" },
+        { "label": "Best for", "value": "A first real foundation in electronics" }
+      ],
+      "tip": "Keep a notebook and a cheap multimeter nearby. Pause after each circuit and try to predict the current before he explains it.",
+      "links": [
+        { "label": "Kanopy title", "url": "https://www.kanopy.com/product/understanding-modern-electronics" },
+        { "label": "Great Courses page", "url": "https://shop.thegreatcourses.com/understanding-modern-electronics" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "everyday-engineering",
+      "num": "E2",
+      "name": "Everyday Engineering",
+      "area": "Stephen Ressler",
+      "badge": "Best diagrams",
+      "c1": "#b23a2b",
+      "vibe": "How the built world works: house framing, water supply, sewers, roads, bridges, dams and the electrical grid. Ressler builds over 150 physical models to show why things stand up and how they fail. It is the missing manual for the infrastructure you use every day.",
+      "facts": [
+        { "label": "Taught by", "value": "Stephen Ressler, West Point" },
+        { "label": "Length", "value": "24 lectures, about 30 min each" },
+        { "label": "Tickets", "value": "About 5" },
+        { "label": "You'll learn", "value": "Structural loads, water and power systems, materials, failure and safety" },
+        { "label": "Best for", "value": "Understanding the systems behind the walls" }
+      ],
+      "tip": "Pair it with Understanding Modern Electronics: one covers circuits, the other covers the grid those circuits plug into.",
+      "links": [
+        { "label": "Kanopy title", "url": "https://www.kanopy.com/product/everyday-engineering" },
+        { "label": "Instructor's page", "url": "https://stephenjressler.com/the-great-courses/" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "how-to-program",
+      "num": "E3",
+      "name": "How to Program",
+      "area": "John Keyser",
+      "badge": "Learn a skill",
+      "c1": "#b23a2b",
+      "vibe": "A from-scratch introduction to programming using Python: variables, loops, functions, data structures and the ideas underneath every language. It is slower and more deliberate than a coding bootcamp, which is exactly why it sticks. The natural next step after the electronics course if you want to control hardware.",
+      "facts": [
+        { "label": "Taught by", "value": "John Keyser, Texas A&M" },
+        { "label": "Length", "value": "24 lectures, about 30 min each" },
+        { "label": "Tickets", "value": "About 5" },
+        { "label": "You'll learn", "value": "Python, algorithms, functions, data structures, debugging" },
+        { "label": "Best for", "value": "A first programming language done properly" }
+      ],
+      "tip": "Type every example yourself instead of watching it. The course is designed to be paused and coded along with.",
+      "links": [
+        { "label": "Kanopy title", "url": "https://www.kanopy.com/en/product/349872" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "greatest-structures",
+      "num": "E4",
+      "name": "Understanding the World's Greatest Structures",
+      "area": "Stephen Ressler",
+      "badge": "Engineering as history",
+      "c1": "#b23a2b",
+      "vibe": "The Pantheon, the Eiffel Tower, the Brooklyn Bridge, the Burj Khalifa - how each one carries its load and why the design was a leap. It is engineering explained through landmarks, which makes it the easiest of the Ressler courses to watch for pure pleasure.",
+      "facts": [
+        { "label": "Taught by", "value": "Stephen Ressler, West Point" },
+        { "label": "Length", "value": "24 lectures" },
+        { "label": "Tickets", "value": "About 5" },
+        { "label": "You'll learn", "value": "Arches, domes, trusses, suspension, skyscrapers and structural failure" },
+        { "label": "Best for", "value": "Engineering without the equations" }
+      ],
+      "tip": "Watch one lecture before your next trip downtown; you will never look at a bridge the same way.",
+      "links": [
+        { "label": "Kanopy title", "url": "https://www.kanopy.com/product/understanding-worlds-greatest-structures" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "science-of-flight",
+      "num": "E5",
+      "name": "The Science of Flight",
+      "area": "James W. Gregory",
+      "badge": "Applied physics",
+      "c1": "#b23a2b",
+      "vibe": "Lift, drag, stability, jet engines and supersonic flight, taught through the machines that actually fly. It is the physics of air made concrete, and a good bridge between the electronics course and the astronomy courses.",
+      "facts": [
+        { "label": "Taught by", "value": "James W. Gregory, Ohio State" },
+        { "label": "Length", "value": "24 lectures" },
+        { "label": "Tickets", "value": "About 5" },
+        { "label": "You'll learn", "value": "Aerodynamics, stability, propulsion, flight envelopes" },
+        { "label": "Best for", "value": "Seeing physics do something loud" }
+      ],
+      "tip": "It pairs well with Introduction to Astrophysics if you want a full year of 'things that move through fluids and space'.",
+      "links": [
+        { "label": "Kanopy title", "url": "https://www.kanopy.com/product/science-flight" }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "rest-of-faculty",
+      "text": "The rest of the faculty"
+    },
+    {
+      "type": "p",
+      "text": "If engineering is not the mood this month, these are the strongest courses in the other wings of the catalog."
+    },
+    {
+      "type": "h3",
+      "text": "History"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**The Other Side of History: Daily Life in the Ancient World** - Robert Garland. What ordinary people ate, wore and died of. The single best history course on the service.",
+        "**The Skeptic's Guide to American History** - Mark Stoler. Teaches you to spot myth-making; excellent critical thinking disguised as history.",
+        "**The Middle Ages Around the World** - Joyce Salisbury. Global medieval history, not just Europe.",
+        "**Great Castles of Europe** - architecture, power and daily life in one course."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Science and the mind"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Introduction to Astrophysics** - Joshua Winn. Black holes and dark matter explained properly, with the maths kept honest.",
+        "**Physics and Our Universe: How It All Works** - Richard Wolfson. The full introductory physics sequence; a 60-lecture commitment.",
+        "**Why Insects Matter: Earth's Most Essential Species** - Scott Solomon. Makes the small things consequential.",
+        "**Real Zen for Real Life** - Bret W. Davis. Philosophy and practice together; unusually clear for a Western beginner.",
+        "**Cognitive Behavioral Therapy for Daily Life** - Jason Satterfield. Practical tools for anxiety and rumination."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Make and do"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**How to Draw** - David Brody. A real studio course; pencil and paper only.",
+        "**How to Paint** - Ricky Allman. Oil technique, step by step.",
+        "**Fundamentals of Photography** - Joel Sartore. Composition, light and exposure.",
+        "**The Guide to Birding in North America** - National Geographic. Identification, song and migration.",
+        "**Learning Spanish: How to Understand and Speak a New Language** - Bill Worden. A solid video foundation.",
+        "**The Joy of Mediterranean Cooking** - Bill Briwa. Cook-along friendly."
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "semester-plans",
+      "text": "Three ways to spend your twenty"
+    },
+    {
+      "type": "p",
+      "text": "Each plan below is four courses at about five tickets each. Pick one for the month, or mix a track with something from another wing."
+    },
+    {
+      "type": "route",
+      "title": "Plan A - The engineer's semester",
+      "stops": [
+        "**Understanding Modern Electronics** - the foundation. Claim it first and work through it in order.",
+        "**Everyday Engineering** - zoom out from the circuit to the grid, the water main and the bridge.",
+        "**How to Program** - learn the language that lets you control the hardware.",
+        "**The Science of Flight** - applied physics as a palate cleanser."
+      ],
+      "note": "Best for someone who wants to actually understand the bench, the house and the machine."
+    },
+    {
+      "type": "route",
+      "title": "Plan B - The humanist's semester",
+      "stops": [
+        "**The Other Side of History** - start with the people history usually skips.",
+        "**The Skeptic's Guide to American History** - learn how the story gets built.",
+        "**Real Zen for Real Life** - a practice to balance all the analysis.",
+        "**Great Utopian and Dystopian Works of Literature** - why imagined futures dominate the shelf."
+      ],
+      "note": "History, philosophy and literature, with one course that asks you to sit still."
+    },
+    {
+      "type": "route",
+      "title": "Plan C - The maker's semester",
+      "stops": [
+        "**How to Draw** - the cheapest way to learn to see.",
+        "**How to Paint** - add colour and surface.",
+        "**Fundamentals of Photography** - composition and light, on a phone or a camera.",
+        "**The Joy of Mediterranean Cooking** - finish the month with something you can eat."
+      ],
+      "note": "Four skills that improve with practice, not four subjects to memorise."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "icon": "star",
+      "title": "Stretch the budget with hoopla",
+      "text": "Markham also gives you 10 hoopla borrows a month, and a number of Great Courses are on hoopla too. If a course is available in both places, spend hoopla on it and save your Kanopy tickets for the titles hoopla does not have. Check the same title in both apps before you commit."
+    },
+    {
+      "type": "h2",
+      "id": "getting-your-moneys-worth",
+      "text": "Getting your money's worth"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        "Claim all four courses in the first week of the month - access windows start when you spend.",
+        "Read the ticket price and access length on the title page before pressing play.",
+        "Watch with a notebook, and pause to write the one idea you want to keep.",
+        "Do the exercises. The electronics, programming and drawing courses only work if you do.",
+        "Use the app on a TV or tablet for the long courses; the phone is fine for a commute lecture.",
+        "Let a course expire rather than rush it - a half-watched course is worse than a fresh one.",
+        "Check hoopla first for titles that appear in both catalogs.",
+        "Pair the electronics course with a visit to the Markham Makerspace if you want to build something."
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "p",
+      "text": "Twenty tickets is not a small budget - it is a semester. Pick four courses, claim them early, and finish them before the month resets. If you find an electronics or engineering course worth adding to this guide, tell me and I will put it in the next issue. Now go spend the tickets."
+    },
+    {
+      "type": "sources",
+      "title": "Sources & further reading",
+      "items": [
+        { "label": "Markham Public Library - Kanopy and Movies & TV", "url": "https://markhampubliclibrary.ca/resources-types/movies-tv/" },
+        { "label": "Kanopy - The Great Courses category", "url": "https://www.kanopy.com/en/category/915" },
+        { "label": "Kanopy Help - Using tickets", "url": "https://help.kanopy.com/en-us/4260.htm" },
+        { "label": "Understanding Modern Electronics - Kanopy", "url": "https://www.kanopy.com/product/understanding-modern-electronics" },
+        { "label": "Everyday Engineering - Kanopy", "url": "https://www.kanopy.com/product/everyday-engineering" },
+        { "label": "How to Program - Kanopy", "url": "https://www.kanopy.com/en/product/349872" },
+        { "label": "The Other Side of History - Kanopy", "url": "https://www.kanopy.com/en/product/13442993" },
+        { "label": "Introduction to Astrophysics - Kanopy", "url": "https://www.kanopy.com/product/introduction-astrophysics" },
+        { "label": "Real Zen for Real Life - Kanopy", "url": "https://www.kanopy.com/en/product/12392738" }
+      ]
+    }
+  ]
+}
