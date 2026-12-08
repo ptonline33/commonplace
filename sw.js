@@ -6,7 +6,7 @@
  *  - /api/*: network-only. Cloud posts and claps are live data and should
  *    never be served from a stale cache.
  */
-const VERSION = "commonplace-v9";
+const VERSION = "commonplace-v10";
 const SHELL = [
   "./",
   "index.html",
@@ -22,6 +22,8 @@ const SHELL = [
   "fonts/lexend-latin-700-normal.woff2",
   "fonts/lora-latin-400-normal.woff2",
   "fonts/lora-latin-700-normal.woff2",
+  "fonts/opendyslexic-latin-400-normal.woff2",
+  "fonts/opendyslexic-latin-700-normal.woff2",
   "icons/icon-192.png",
   "icons/icon-512.png",
   "icons/icon-maskable-512.png",

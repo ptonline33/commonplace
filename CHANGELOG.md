@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-08 — Vibrant theme + working reader controls + OpenDyslexic
+
+- Rebuilt the visual theme: gradient-mesh background, glass sticky header with a logo mark, rounded card-based journal list, gradient hero, coloured course/venue cards, modern callouts, stats, routes and TOC. Light and dark palettes both updated.
+- Fixed the header reader controls: font and text-size tools are now visible on every view, live in a sticky header, update the `Aa` preview and post excerpts, announce changes with a toast, and persist across reloads.
+- Added **OpenDyslexic** as a fifth reading font (self-hosted WOFF2, precached), with extra letter/word spacing and line height when selected.
+- Service worker now refreshes the page once when a new version takes control, so theme and font updates appear without a manual hard reload. Bumped `VERSION` to `commonplace-v10`.
+
 ## 2026-12-08 — Issue 06 (Kanopy Great Courses)
 
 - Added **"Twenty Tickets, Four Courses: A Markham Guide to Kanopy's Great Courses"** (Field Guide No. 06). A 20-ticket monthly plan, a featured electronics/engineering track (Understanding Modern Electronics, Everyday Engineering, How to Program, structures, flight), a cooking track from the Culinary Institute of America (Cooking Basics, Everyday Gourmet, vegetables, spices, baking), the strongest courses in the other wings, and four ready-made four-course semesters.

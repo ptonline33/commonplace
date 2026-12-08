@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Commonplace — a general journal</title>
   <meta name="description" content="Essays, field guides and notes from the GTA and beyond. A general journal that works offline.">
-  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141518" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f3ff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0918" media="(prefers-color-scheme: dark)">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -29,13 +29,15 @@
     </nav>
     <div class="top-actions">
       <button id="backBtn" class="link-btn" type="button" hidden>&larr; Home</button>
-      <div class="tools" id="readerTools" hidden>
+      <div class="tools" id="readerTools">
+        <span class="preview" id="fontPreview" aria-hidden="true">Aa</span>
         <label class="pick"><span class="sr-only">Reading font</span>
           <select id="fontSelect" aria-label="Reading font">
             <option value="atkinson">Atkinson</option>
             <option value="literata">Literata</option>
             <option value="lexend">Lexend</option>
             <option value="lora">Lora</option>
+            <option value="dyslexic">OpenDyslexic</option>
           </select>
         </label>
         <button id="smallerBtn" class="link-btn size-btn" type="button" aria-label="Smaller text">A&minus;</button>

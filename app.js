@@ -305,7 +305,15 @@ const FONTS = {
   atkinson: '"Atkinson Hyperlegible", Arial, sans-serif',
   literata: '"Literata", Georgia, serif',
   lexend: '"Lexend", Arial, sans-serif',
-  lora: '"Lora", Georgia, serif'
+  lora: '"Lora", Georgia, serif',
+  dyslexic: '"OpenDyslexic", "Atkinson Hyperlegible", Arial, sans-serif'
+};
+const FONT_LABELS = {
+  atkinson: "Atkinson Hyperlegible",
+  literata: "Literata",
+  lexend: "Lexend",
+  lora: "Lora",
+  dyslexic: "OpenDyslexic (dyslexia-friendly)"
 };
 function resolvedTheme() {
   if (state.prefs.theme === "light" || state.prefs.theme === "dark") return state.prefs.theme;
@@ -319,13 +327,16 @@ function applyAppearance() {
     btn.textContent = theme === "dark" ? "☀" : "☾";
     btn.setAttribute("aria-label", theme === "dark" ? "Switch to light appearance" : "Switch to dark appearance");
   }
-  const color = theme === "dark" ? "#141518" : "#f7f5f0";
+  const color = theme === "dark" ? "#0b0918" : "#f6f3ff";
   document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute("content", color));
 }
 function applyPrefs() {
-  document.documentElement.style.setProperty("--reader-font", FONTS[state.prefs.font] || FONTS.atkinson);
+  const font = FONTS[state.prefs.font] ? state.prefs.font : "atkinson";
+  document.documentElement.style.setProperty("--reader-font", FONTS[font]);
   document.documentElement.style.setProperty("--reader-size", (1.16 * state.prefs.size).toFixed(3) + "rem");
-  $("fontSelect").value = state.prefs.font;
+  document.documentElement.setAttribute("data-reader-font", font);
+  const select = $("fontSelect");
+  if (select) select.value = font;
   applyAppearance();
 }
 function savePrefs() { store("prefs", JSON.stringify(state.prefs)); }
@@ -358,7 +369,7 @@ function router() {
   $("postView").hidden = !isPost;
   $("aboutView").hidden = !isAbout;
   $("backBtn").hidden = !(isPost || isAbout);
-  $("readerTools").hidden = !isPost;
+  $("readerTools").hidden = false; // reading controls stay available on every view
   $("shareBtn").hidden = !isPost;
   $("toc").hidden = true;
   document.querySelectorAll("[data-nav]").forEach((a) =>
@@ -390,9 +401,21 @@ async function boot() {
                         : mq.addListener(() => { if (state.prefs.theme === "system") applyAppearance(); });
   }
 
-  $("fontSelect").addEventListener("change", (e) => { state.prefs.font = e.target.value; applyPrefs(); savePrefs(); });
-  $("smallerBtn").addEventListener("click", () => { state.prefs.size = Math.max(0.8, +(state.prefs.size - 0.1).toFixed(2)); applyPrefs(); savePrefs(); });
-  $("biggerBtn").addEventListener("click", () => { state.prefs.size = Math.min(1.6, +(state.prefs.size + 0.1).toFixed(2)); applyPrefs(); savePrefs(); });
+  $("fontSelect").addEventListener("change", (e) => {
+    state.prefs.font = e.target.value;
+    applyPrefs(); savePrefs();
+    toast("Reading font: " + (FONT_LABELS[state.prefs.font] || state.prefs.font));
+  });
+  $("smallerBtn").addEventListener("click", () => {
+    state.prefs.size = Math.max(0.8, +(state.prefs.size - 0.1).toFixed(2));
+    applyPrefs(); savePrefs();
+    toast("Text size: " + Math.round(state.prefs.size * 100) + "%");
+  });
+  $("biggerBtn").addEventListener("click", () => {
+    state.prefs.size = Math.min(1.6, +(state.prefs.size + 0.1).toFixed(2));
+    applyPrefs(); savePrefs();
+    toast("Text size: " + Math.round(state.prefs.size * 100) + "%");
+  });
 
   $("installBtn").addEventListener("click", doInstall);
   $("shareBtn").addEventListener("click", sharePost);
@@ -427,7 +450,18 @@ async function boot() {
   window.addEventListener("hashchange", router);
 
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js").catch(() => {});
+    // Refresh once when a new service worker takes control, so theme and font
+    // updates appear immediately instead of waiting for a manual hard reload.
+    const hadController = !!navigator.serviceWorker.controller;
+    let refreshing = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadController || refreshing) return;
+      refreshing = true;
+      location.reload();
+    });
+    navigator.serviceWorker.register("sw.js")
+      .then((reg) => reg.update().catch(() => {}))
+      .catch(() => {});
   }
 
   try {
