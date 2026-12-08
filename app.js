@@ -155,7 +155,6 @@ function renderHome() {
   }
   $("postGrid").innerHTML = posts.map((p) => `
     <a class="post-item" href="#/post/${esc(p.slug)}">
-      <span class="post-item-meta">${esc(p.issue || "")} &middot; ${esc(fmtDate(p.date))} &middot; ${esc(p.readMinutes || 8)} min read</span>
       <span class="post-item-title">${esc(p.title)}</span>
       <span class="post-item-dek">${esc(p.dek)}</span>
       <span class="post-item-more">Read &rarr;</span>

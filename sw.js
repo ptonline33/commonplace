@@ -6,12 +6,12 @@
  *  - /api/*: network-only. Cloud posts and claps are live data and should
  *    never be served from a stale cache.
  */
-const VERSION = "commonplace-v15";
+const VERSION = "commonplace-v16";
 const SHELL = [
   "./",
   "index.html",
-  "styles.css?v=15",
-  "app.js?v=15",
+  "styles.css?v=16",
+  "app.js?v=16",
   "config.js",
   "manifest.webmanifest",
   "fonts/atkinson-hyperlegible-latin-400-normal.woff2",

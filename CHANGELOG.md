@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — Cleaner post cards
+
+- Removed the issue/date/read-time metadata line from journal cards. Cards now show just the title, summary and read link. The change lives in the card renderer, so it applies to every existing and future post automatically. Bumped `VERSION` to `commonplace-v16`.
+
 ## 2026-12-08 — Non-sticky header
 
 - Reverted the header to scroll away with the page instead of staying pinned to the top, and restored the original full **"Hide header"** button with the floating **"Show header"** control on every screen size.
