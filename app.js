@@ -57,6 +57,11 @@ function fmtDate(iso) {
 }
 function store(key, val) { try { localStorage.setItem("commonplace:" + key, val); } catch (_) {} }
 function read(key) { try { return localStorage.getItem("commonplace:" + key); } catch (_) { return null; } }
+function headerOffset() {
+  const bar = $("topbar");
+  if (!bar || document.body.classList.contains("header-hidden")) return 20;
+  return Math.round(bar.getBoundingClientRect().height + 18);
+}
 /* ------------------------------ block renderer ------------------------------ */
 function renderBlocks(blocks) {
   state.tocIds = [];
@@ -205,7 +210,7 @@ function buildToc() {
   toc.querySelectorAll("a").forEach((a) => a.addEventListener("click", (ev) => {
     ev.preventDefault();
     const target = $(a.dataset.toc);
-    if (target) window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - 24, behavior: "smooth" });
+    if (target) window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - headerOffset(), behavior: "smooth" });
   }));
 }
 
@@ -292,9 +297,10 @@ function updateProgress() {
   }
   if (!$("postView").hidden && state.tocIds.length) {
     let active = state.tocIds[0].id;
+    const line = headerOffset() + 8;
     for (const t of state.tocIds) {
       const el = $(t.id);
-      if (el && el.getBoundingClientRect().top <= 80) active = t.id;
+      if (el && el.getBoundingClientRect().top <= line) active = t.id;
     }
     $("toc").querySelectorAll("a").forEach((a) => a.classList.toggle("active", a.dataset.toc === active));
   }
@@ -379,7 +385,7 @@ function router() {
     openPost(postMatch[1]).then(() => {
       if (postMatch[2]) {
         const target = $(postMatch[2]);
-        if (target) window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - 24, behavior: "auto" });
+        if (target) window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - headerOffset(), behavior: "auto" });
       }
     });
   } else { state.currentSlug = null; updateProgress(); }
