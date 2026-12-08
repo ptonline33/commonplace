@@ -4,7 +4,7 @@
   "blocks": [
     {
       "type": "lead",
-      "text": "A Markham Public Library card gets you **20 Kanopy tickets a month**, and a full Great Course usually costs about **five** of them. That is four complete university-style courses every month - enough to run a real self-directed semester. It is also enough to finally explore the electronics and engineering series hiding in the catalog. Here is how I would spend the twenty."
+      "text": "A Markham Public Library card gets you **20 Kanopy tickets a month**, and a full Great Course usually costs about **five** of them. That is four complete university-style courses every month - enough to run a real self-directed semester. It is also enough to finally explore the electronics, engineering and culinary-school series hiding in the catalog. Here is how I would spend the twenty."
     },
     {
       "type": "p",
@@ -205,14 +205,149 @@
         "**How to Paint** - Ricky Allman. Oil technique, step by step.",
         "**Fundamentals of Photography** - Joel Sartore. Composition, light and exposure.",
         "**The Guide to Birding in North America** - National Geographic. Identification, song and migration.",
-        "**Learning Spanish: How to Understand and Speak a New Language** - Bill Worden. A solid video foundation.",
-        "**The Joy of Mediterranean Cooking** - Bill Briwa. Cook-along friendly."
+        "**Learning Spanish: How to Understand and Speak a New Language** - Bill Worden. A solid video foundation."
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "cooking",
+      "text": "The cooking track"
+    },
+    {
+      "type": "p",
+      "text": "Kanopy also carries the Culinary Institute of America's Great Courses, and this is the strongest practical wing of the catalog. If your goal is to stop following recipes and start cooking, these are the ones worth the tickets. For the history of food rather than the technique, Ken Albala's **Food: A Cultural Culinary History** is the companion piece."
+    },
+    {
+      "type": "venue",
+      "id": "cooking-basics",
+      "num": "C1",
+      "name": "Cooking Basics: What Everyone Should Know",
+      "area": "Sean Kahlenberg",
+      "badge": "Start here",
+      "c1": "#b23a2b",
+      "vibe": "A real culinary-school foundation, filmed at the Culinary Institute of America: knife skills, heat management, stocks, sauces, sautéing, roasting, braising, pasta and seafood. Kahlenberg teaches the why behind each step, which is what separates cooking from reheating. If you only take one cooking course, take this one.",
+      "facts": [
+        { "label": "Taught by", "value": "Sean Kahlenberg, Culinary Institute of America" },
+        { "label": "Length", "value": "24 lectures, about 30 min each" },
+        { "label": "Tickets", "value": "About 5 - check the title page" },
+        { "label": "You'll learn", "value": "Knife skills, heat control, stocks, sauces, proteins, pasta, plating" },
+        { "label": "Best for", "value": "A first proper cooking education" }
+      ],
+      "tip": "Pick one technique a week and cook it twice - once to follow along, once without the video.",
+      "links": [
+        { "label": "Kanopy title", "url": "https://www.kanopy.com/product/11284543" },
+        { "label": "Great Courses page", "url": "https://shop.thegreatcourses.com/cooking-basics-what-everyone-should-know" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "lost-art-of-cooking",
+      "num": "C2",
+      "name": "The Everyday Gourmet: Rediscovering the Lost Art of Cooking",
+      "area": "Bill Briwa",
+      "badge": "Most complete",
+      "c1": "#b23a2b",
+      "vibe": "Briwa's flagship course: sautéing, roasting, braising, grilling, sauces, grains and seasoning, taught with the calm of a chef who has done each thing ten thousand times. At 24 lectures and 14 hours, it is the most comprehensive single cooking course in the catalog.",
+      "facts": [
+        { "label": "Taught by", "value": "Bill Briwa, Culinary Institute of America" },
+        { "label": "Length", "value": "24 lectures, about 14 hours" },
+        { "label": "Tickets", "value": "About 5" },
+        { "label": "You'll learn", "value": "Foundational techniques for proteins, vegetables, grains and sauces" },
+        { "label": "Best for", "value": "Replacing recipe-following with technique" }
+      ],
+      "tip": "The seasoning and sauce lectures alone are worth the tickets. Watch them twice before your next dinner party.",
+      "links": [
+        { "label": "Kanopy title", "url": "https://www.kanopy.com/product/everyday-gourmet-rediscovering-lost-art-co" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "mediterranean-cooking",
+      "num": "C3",
+      "name": "The Everyday Gourmet: The Joy of Mediterranean Cooking",
+      "area": "Bill Briwa",
+      "badge": "Best cuisine",
+      "c1": "#b23a2b",
+      "vibe": "A tour of the Mediterranean through its cooking: olive oil, vegetables, grains, fish, herbs and the simple logic that makes the region's food so good. Lighter and more cuisine-specific than the flagship course - the right pick if you want to cook a place rather than drill a technique.",
+      "facts": [
+        { "label": "Taught by", "value": "Bill Briwa, Culinary Institute of America" },
+        { "label": "Length", "value": "16 lectures" },
+        { "label": "Tickets", "value": "About 5" },
+        { "label": "You'll learn", "value": "The Mediterranean pantry, vegetable and grain dishes, fish, herbs and oils" },
+        { "label": "Best for", "value": "Cooking a cuisine rather than a technique" }
+      ],
+      "tip": "Cook one dish from each region as you go. It turns the course into a dinner series instead of a box set.",
+      "links": [
+        { "label": "Kanopy title", "url": "https://www.kanopy.com/product/everyday-gourmet-joy-mediterranean-cooking" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "cooking-with-vegetables",
+      "num": "C4",
+      "name": "The Everyday Gourmet: Cooking With Vegetables",
+      "area": "Bill Briwa",
+      "badge": "Best weeknight",
+      "c1": "#b23a2b",
+      "vibe": "How to make vegetables the centre of the plate instead of an afterthought: roasting, grilling, braising, puréeing and building flavour without meat. Twenty-four lectures and 14 hours, and the most useful course here for the dinner you actually make on a Tuesday.",
+      "facts": [
+        { "label": "Taught by", "value": "Bill Briwa, Culinary Institute of America" },
+        { "label": "Length", "value": "24 lectures, about 14 hours" },
+        { "label": "Tickets", "value": "About 5" },
+        { "label": "You'll learn", "value": "Vegetable cookery, texture, seasoning and plant-forward meals" },
+        { "label": "Best for", "value": "Everyday dinners and eating more vegetables" }
+      ],
+      "tip": "Start with the roasting and purée lectures; they permanently change how you use an oven.",
+      "links": [
+        { "label": "Kanopy title", "url": "https://www.kanopy.com/en/product/1113190" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "spices",
+      "num": "C5",
+      "name": "The Everyday Gourmet: Essential Secrets of Spices in Cooking",
+      "area": "Bill Briwa",
+      "badge": "Shortest",
+      "c1": "#b23a2b",
+      "vibe": "A short, focused course on how spices work and how to combine them: toasting, blooming, balancing and building your own blends. At about three hours it is cheap in tickets and immediately useful - the best quick win in the cooking catalog.",
+      "facts": [
+        { "label": "Taught by", "value": "Bill Briwa, Culinary Institute of America" },
+        { "label": "Length", "value": "About 3 hours" },
+        { "label": "Tickets", "value": "About 3" },
+        { "label": "You'll learn", "value": "Toasting, blooming, blends and balancing flavours" },
+        { "label": "Best for", "value": "A cheap, immediate upgrade to your cooking" }
+      ],
+      "tip": "Buy whole spices and a cheap grinder before you start. The difference is not subtle.",
+      "links": [
+        { "label": "Kanopy title", "url": "https://www.kanopy.com/product/everyday-gourmet-essential-secrets-spices-cooking" }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "baking",
+      "num": "C6",
+      "name": "The Everyday Gourmet: Baking Pastries and Desserts",
+      "area": "Stephen Durfee",
+      "badge": "Best for bakers",
+      "c1": "#b23a2b",
+      "vibe": "A six-lesson pastry course covering doughs, custards, chocolate and the precision that baking demands. Short enough to finish in a weekend, and a good test of whether the baking bug is real before you commit a full five tickets.",
+      "facts": [
+        { "label": "Taught by", "value": "Stephen Durfee, Culinary Institute of America" },
+        { "label": "Length", "value": "6 lessons" },
+        { "label": "Tickets", "value": "About 3" },
+        { "label": "You'll learn", "value": "Pastry doughs, custards, chocolate and finishing" },
+        { "label": "Best for", "value": "Bakers who want to know why it works" }
+      ],
+      "tip": "Weigh your ingredients instead of scooping. Baking rewards precision more than any other kind of cooking.",
+      "links": [
+        { "label": "Kanopy title", "url": "https://www.kanopy.com/product/everyday-gourmet-baking-pastries-and-desse" }
       ]
     },
     {
       "type": "h2",
       "id": "semester-plans",
-      "text": "Three ways to spend your twenty"
+      "text": "Four ways to spend your twenty"
     },
     {
       "type": "p",
@@ -250,6 +385,17 @@
         "**The Joy of Mediterranean Cooking** - finish the month with something you can eat."
       ],
       "note": "Four skills that improve with practice, not four subjects to memorise."
+    },
+    {
+      "type": "route",
+      "title": "Plan D - The cook's semester",
+      "stops": [
+        "**Cooking Basics** - knife skills, heat and the techniques everything else stands on.",
+        "**Rediscovering the Lost Art of Cooking** - the comprehensive technique course.",
+        "**Cooking With Vegetables** - make the everyday dinner better.",
+        "**Baking Pastries and Desserts** - a short, precise finish."
+      ],
+      "note": "Swap in The Joy of Mediterranean Cooking if you would rather cook a cuisine than drill technique."
     },
     {
       "type": "callout",
@@ -295,7 +441,10 @@
         { "label": "How to Program - Kanopy", "url": "https://www.kanopy.com/en/product/349872" },
         { "label": "The Other Side of History - Kanopy", "url": "https://www.kanopy.com/en/product/13442993" },
         { "label": "Introduction to Astrophysics - Kanopy", "url": "https://www.kanopy.com/product/introduction-astrophysics" },
-        { "label": "Real Zen for Real Life - Kanopy", "url": "https://www.kanopy.com/en/product/12392738" }
+        { "label": "Real Zen for Real Life - Kanopy", "url": "https://www.kanopy.com/en/product/12392738" },
+        { "label": "Kanopy - The Great Courses: Cooking", "url": "https://www.kanopy.com/en/category/915/44501" },
+        { "label": "Cooking Basics: What Everyone Should Know - Kanopy", "url": "https://www.kanopy.com/product/11284543" },
+        { "label": "The Everyday Gourmet: Rediscovering the Lost Art of Cooking - Kanopy", "url": "https://www.kanopy.com/product/everyday-gourmet-rediscovering-lost-art-co" }
       ]
     }
   ]

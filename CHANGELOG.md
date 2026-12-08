@@ -2,8 +2,8 @@
 
 ## 2026-12-08 — Issue 06 (Kanopy Great Courses)
 
-- Added **"Twenty Tickets, Four Courses: A Markham Guide to Kanopy's Great Courses"** (Field Guide No. 06). A 20-ticket monthly plan, a featured electronics/engineering track (Understanding Modern Electronics, Everyday Engineering, How to Program, structures, flight), the strongest courses in the other wings, and three ready-made four-course semesters.
-- Registered it in `posts/index.json`, precached it in `sw.js`, and bumped `VERSION` to `commonplace-v8`. The journal now has six posts.
+- Added **"Twenty Tickets, Four Courses: A Markham Guide to Kanopy's Great Courses"** (Field Guide No. 06). A 20-ticket monthly plan, a featured electronics/engineering track (Understanding Modern Electronics, Everyday Engineering, How to Program, structures, flight), a cooking track from the Culinary Institute of America (Cooking Basics, Everyday Gourmet, vegetables, spices, baking), the strongest courses in the other wings, and four ready-made four-course semesters.
+- Registered it in `posts/index.json`, precached it in `sw.js`, and bumped `VERSION` to `commonplace-v9`. The journal now has six posts.
 
 ## 2026-12-08 — Issue 05 (sauna & cold plunge)
 
