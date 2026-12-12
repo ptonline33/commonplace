@@ -1,7 +1,7 @@
 {
-  "name": "Commonplace — a general journal",
+  "name": "Commonplace — a blog about anything",
   "short_name": "Commonplace",
-  "description": "Essays, field guides and notes from the GTA and beyond. A general journal that works offline.",
+  "description": "A blog about anything. Works offline.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
@@ -17,6 +17,6 @@
     { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Read the first post", "short_name": "First post", "url": "./#/post/best-pool-halls-gta", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+    { "name": "Open posts", "short_name": "Posts", "url": "./#/", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
   ]
 }

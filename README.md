@@ -2,7 +2,7 @@
 
 **Live:** [commonplace-notes.vercel.app](https://commonplace-notes.vercel.app) · **Source:** [github.com/ptonline33/commonplace](https://github.com/ptonline33/commonplace)
 
-A small, offline-first **general blog PWA**. The journal has no niche: essays, field guides, city notes, how-tos and detours. Issue 01 happens to be a fully researched guide to the best pool halls in the Greater Toronto Area — that's a post, not the theme.
+A small, offline-first **blog PWA**. Write about anything: essays, guides, notes, and everything in between.
 
 ## Visual language
 
@@ -17,7 +17,7 @@ A quiet, text-first editorial light/dark theme:
 ## What's inside
 
 ```
-index.html               app shell (hash router: #/, #/post/:slug, #/about)
+index.html               app shell (hash router: #/, #/post/:slug)
 styles.css               editorial light/dark theme
 app.js                   router, block renderer, appearance + reader prefs, claps, install
 config.js                public Supabase URL/anon key (safe to ship)
@@ -87,4 +87,4 @@ Until the tables exist the site is fully functional with bundled posts and local
 
 ## Content note
 
-Venue hours, rates and addresses in issue 01 were researched from the rooms' own websites and published listings in November 2026 (sources are listed at the bottom of the guide). **They change.** Call ahead before a long trip — the guide says so too.
+Details in posts (hours, rates, addresses, etc.) can change. Check official sources before making plans.

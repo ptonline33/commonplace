@@ -6,12 +6,12 @@
  *  - /api/*: network-only. Cloud posts and claps are live data and should
  *    never be served from a stale cache.
  */
-const VERSION = "commonplace-v16";
+const VERSION = "commonplace-v18";
 const SHELL = [
   "./",
   "index.html",
-  "styles.css?v=16",
-  "app.js?v=16",
+  "styles.css?v=17",
+  "app.js?v=17",
   "config.js",
   "manifest.webmanifest",
   "fonts/atkinson-hyperlegible-latin-400-normal.woff2",
@@ -31,7 +31,6 @@ const SHELL = [
   "posts/index.json",
   "posts/best-pool-halls-gta.json",
   "posts/one-fare-end-to-end-501-queen.json",
-  "posts/how-to-keep-a-commonplace-book.json",
   "posts/the-quiet-download.json",
   "posts/sauna-cold-plunge-markham-richmond-hill.json",
   "posts/twenty-tickets-kanopy-great-courses-markham.json"

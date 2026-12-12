@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — Cards: metadata back, summary removed
+
+- Post cards now show the issue/date/read-time line and the title, without the summary paragraph. This is handled in the card renderer, so every existing and future post follows it automatically. Bumped `VERSION` to `commonplace-v17`.
+
 ## 2026-12-08 — Cleaner post cards
 
 - Removed the issue/date/read-time metadata line from journal cards. Cards now show just the title, summary and read link. The change lives in the card renderer, so it applies to every existing and future post automatically. Bumped `VERSION` to `commonplace-v16`.

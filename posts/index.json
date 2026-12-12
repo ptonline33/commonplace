@@ -34,20 +34,6 @@
       "published": true
     },
     {
-      "slug": "how-to-keep-a-commonplace-book",
-      "issue": "03",
-      "title": "How to Keep a Commonplace Book (and Why It's Worth the Trouble)",
-      "dek": "The journal is named after an old, unfashionable habit: copying down anything worth returning to. What a commonplace book is, how to start one in ten minutes, and how to keep it from becoming another abandoned system.",
-      "kicker": "Essay No. 03",
-      "date": "2026-11-10",
-      "author": "Andrew",
-      "readMinutes": 7,
-      "tags": ["Essay", "How-to", "Writing", "Notes"],
-      "accent": ["#b23a2b"],
-      "file": "posts/how-to-keep-a-commonplace-book.json",
-      "published": true
-    },
-    {
       "slug": "the-quiet-download",
       "issue": "04",
       "title": "The Quiet Download: What Your ISP Sees When a Server Does the Torrenting",

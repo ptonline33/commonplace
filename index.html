@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Commonplace — a general journal</title>
-  <meta name="description" content="Essays, field guides and notes from the GTA and beyond. A general journal that works offline.">
+  <meta name="description" content="A blog about anything. Works offline.">
   <meta name="theme-color" content="#f6f3ff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0b0918" media="(prefers-color-scheme: dark)">
   <meta name="mobile-web-app-capable" content="yes">
@@ -12,11 +12,11 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Commonplace">
-  <meta property="og:description" content="A general journal: essays, field guides and notes. Works offline.">
+  <meta property="og:description" content="A blog about anything. Works offline.">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon-192.png" type="image/png">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=16">
+  <link rel="stylesheet" href="styles.css?v=17">
 </head>
 <body>
   <div id="readingProgress" class="reading-progress" aria-hidden="true"><span></span></div>
@@ -25,7 +25,6 @@
     <a class="brand" href="#/">Commonplace</a>
     <nav class="main-nav" aria-label="Main">
       <a class="nav-link" href="#/" data-nav="home">Journal</a>
-      <a class="nav-link" href="#/about" data-nav="about">About</a>
     </nav>
     <div class="top-actions">
       <button id="backBtn" class="link-btn" type="button" hidden>&larr; Home</button>
@@ -55,18 +54,18 @@
     <!-- ---------- HOME ---------- -->
     <section id="homeView" class="view">
       <div class="hero">
-        <p class="eyebrow">A general journal</p>
-        <h1>A place for everything worth writing down.</h1>
-        <p class="hero-sub">Essays, field guides, city notes and the occasional long read. No fixed beat, no niche &mdash; just things worth putting into words.</p>
+        <p class="eyebrow">Blog</p>
+        <h1>A blog about anything.</h1>
+        <p class="hero-sub">Write about whatever’s on your mind—notes, ideas, guides, stories, and everything in between.</p>
       </div>
 
       <div class="section-head">
-        <h2>Journal</h2>
+        <h2>Posts</h2>
         <span class="muted" id="postCount"></span>
       </div>
 
       <div id="postGrid" class="post-list" aria-live="polite">
-        <p class="muted">Loading the journal&hellip;</p>
+        <p class="muted">Loading posts&hellip;</p>
       </div>
     </section>
 
@@ -81,36 +80,17 @@
         </article>
       </div>
     </section>
-
-    <!-- ---------- ABOUT ---------- -->
-    <section id="aboutView" class="view" hidden>
-      <div class="prose-card">
-        <p class="eyebrow">About the journal</p>
-        <h1>A notebook with no assigned subject.</h1>
-        <p class="lead">Commonplace is a small independent blog for anything worth writing down. The first post happens to be a field guide to pool halls in the Greater Toronto Area, but the journal itself is deliberately general: essays, city notes, how-tos, reading lists and detours.</p>
-        <h2>What you&rsquo;ll find here</h2>
-        <ul>
-          <li><strong>Researched guides</strong> with real addresses, hours, rates and practical detail.</li>
-          <li><strong>Plain-language notes</strong> on how things work, from table etiquette to transit routes.</li>
-          <li><strong>Essays and reading lists</strong> whenever the mood strikes.</li>
-          <li><strong>Honest caveats</strong> &mdash; a source list and a reminder that details change.</li>
-        </ul>
-        <h2>Built as a PWA</h2>
-        <p>The journal installs on your phone or desktop, works offline, follows your system light/dark preference, and remembers your reading font and text size. Posts ship with the app, so the whole thing is available with no signal.</p>
-        <a class="link-btn" href="#/">&larr; Back to the journal</a>
-      </div>
-    </section>
   </main>
 
   <footer class="footer">
-    <span>Commonplace &middot; a general journal</span>
+    <span>Commonplace &middot; a blog</span>
     <span id="offlineBadge" class="offline-badge" hidden>Offline &mdash; reading from cache</span>
-    <span class="footer-links"><a href="#/">Journal</a> &middot; <a href="#/about">About</a></span>
+    <span class="footer-links"><a href="#/">Posts</a></span>
   </footer>
 
   <div id="toast" class="toast" role="status" hidden></div>
 
   <script src="config.js"></script>
-  <script src="app.js?v=16" defer></script>
+  <script src="app.js?v=17" defer></script>
 </body>
 </html>

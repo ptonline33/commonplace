@@ -50,30 +50,6 @@ on conflict (slug) do update set
   tags = excluded.tags,
   published = excluded.published;
 
--- Issue 03 — Essay / How-to
-insert into public.blog_posts
-  (slug, title, dek, kicker, author, "date", read_minutes, tags, accent, file, published)
-values
-  (
-    'how-to-keep-a-commonplace-book',
-    'How to Keep a Commonplace Book (and Why It''s Worth the Trouble)',
-    'The journal is named after an old, unfashionable habit: copying down anything worth returning to. What a commonplace book is, how to start one in ten minutes, and how to keep it from becoming another abandoned system.',
-    'Essay No. 03',
-    'Andrew',
-    '2026-11-10',
-    7,
-    array['Essay', 'How-to', 'Writing', 'Notes']::text[],
-    array['#b23a2b']::text[],
-    'posts/how-to-keep-a-commonplace-book.json',
-    true
-  )
-on conflict (slug) do update set
-  title = excluded.title,
-  dek = excluded.dek,
-  read_minutes = excluded.read_minutes,
-  tags = excluded.tags,
-  published = excluded.published;
-
 -- Issue 04 - How-to / Tech note
 insert into public.blog_posts
   (slug, title, dek, kicker, author, "date", read_minutes, tags, accent, file, published)
