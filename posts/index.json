@@ -109,6 +109,28 @@
       ],
       "file": "posts/twenty-tickets-kanopy-great-courses-markham.json",
       "published": true
+    },
+    {
+      "slug": "third-places-no-cover-markham",
+      "issue": "07",
+      "title": "Third Places, No Cover: A Markham Guide to Free Spots to Sit, Read, and Work",
+      "dek": "You don't need to buy a coffee to earn a table. Six free, no-cover spots across Markham and Richmond Hill - libraries that actually work for reading, deep work, or a quiet reset - with addresses, hours links and what each one is best for.",
+      "kicker": "Field Guide No. 07",
+      "date": "2026-12-15",
+      "author": "Andrew",
+      "readMinutes": 7,
+      "tags": [
+        "Field Guide",
+        "Markham",
+        "Richmond Hill",
+        "Libraries",
+        "Work"
+      ],
+      "accent": [
+        "#b23a2b"
+      ],
+      "file": "posts/third-places-no-cover-markham.json",
+      "published": true
     }
   ]
 }

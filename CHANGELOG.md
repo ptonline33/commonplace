@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-15 — Added "Third Places, No Cover" field guide (Markham/Richmond Hill)
+
+- **Project:** commonplace
+- **Timestamp:** 2026-12-15
+- **Headline:** New field guide: free, no-cover places to sit, read, and work in Markham/Richmond Hill.
+- **Layman:** Added a new blog post listing good free places to sit and get things done (or just read) around Markham and Richmond Hill — mainly libraries that welcome you without buying anything. Each spot includes the address, what it’s best for, and links to official hours.
+- **Technical:**
+  - Added `posts/third-places-no-cover-markham.json` (slug `third-places-no-cover-markham`, "Field Guide No. 07", 2026-12-15, 7 min read, tags Field Guide/Markham/Richmond Hill/Libraries/Work). 6 venues (Aaniin Library, Richmond Hill Central Library, Unionville Library, Richmond Green Library, Markham Village Library, Thornhill Community Centre Library) using existing block types (lead, p, callout, h2, stats, venue, checklist, divider, quote, sources).
+  - Appended the post entry to `posts/index.json` (issue 07, published true).
+  - Updated `sw.js`: bumped cache `commonplace-v20` -> `commonplace-v21` and precached the new post JSON.
+  - Note: hours are intentionally not hardcoded (seasonal/holiday variance); post links to official MPL/RHPL hours/locations pages. Addresses verified against Markham Public Library (Bibliocommons locations) and RHPL locations pages.
+- **Verification:**
+  - JSON validation: post parses (21 blocks, all block types supported by `renderBlocks`); `posts/index.json` parses with 6 entries, no duplicate slug, and every index file path exists.
+  - `sw.js` contains the new post filename and bumped version.
+
 ## 2026-12-15 — Removed "The 3-2-1 Backup" post (topic to be replaced)
 
 - **Project:** commonplace

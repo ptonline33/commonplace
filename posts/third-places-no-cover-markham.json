@@ -1,0 +1,399 @@
+{
+  "slug": "third-places-no-cover-markham",
+  "title": "Third Places, No Cover: A Markham Guide to Free Spots to Sit, Read, and Work",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Sometimes you just need a table that is not your kitchen table. A **third place** - somewhere that is neither home nor work - makes it easier to read, think, or get through a laptop session without buying your right to sit there. In Markham and Richmond Hill, the best version of this is hiding in plain sight: the public library. This is a practical guide to the free, no-cover spots worth settling into, and how to pick the right one for the kind of day you are having."
+    },
+    {
+      "type": "p",
+      "text": "Every branch below is free to enter, free to sit in, and open to everyone. You do not need to buy a coffee, and you do not need a library card just to walk in and find a seat (a card helps if you want to borrow books or use certain services). The details that matter - hours, holiday closures, and what's on each floor - change, so treat the official hours pages as the final word before you head out."
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "icon": "!",
+      "title": "Check hours before you go",
+      "text": "Branch hours shift by season, holiday and renovation. The addresses and links below are real, but always confirm today's hours on the official locations page before you make the trip."
+    },
+    {
+      "type": "h2",
+      "id": "what-makes-a-good-third-place",
+      "text": "What makes a good third place"
+    },
+    {
+      "type": "p",
+      "text": "Not every free room works for every task. A lively community-centre branch is great for casual reading but rough for deep focus; a quiet corner is perfect for writing and miserable if you need to take a call. The trick is to match the room to the job."
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "$0",
+          "label": "cover, ever"
+        },
+        {
+          "value": "6",
+          "label": "spots worth the trip"
+        },
+        {
+          "value": "2",
+          "label": "library systems (MPL + RHPL)"
+        },
+        {
+          "value": "1",
+          "label": "good seat is all you need"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "the-spots",
+      "text": "The spots, by the kind of day you're having"
+    },
+    {
+      "type": "p",
+      "text": "Six reliable options across Markham and Richmond Hill. Each one earns its place for a different reason - pick the one that fits the work."
+    },
+    {
+      "type": "venue",
+      "id": "aaniin",
+      "num": "01",
+      "name": "Aaniin Library",
+      "area": "Markham (14th & Kennedy)",
+      "badge": "Best all-day setup",
+      "c1": "#b23a2b",
+      "vibe": "Markham Public Library's flagship branch, inside the Aaniin Community Centre. It's modern, bright and built for lingering - the kind of place where you can post up with a laptop for a long stretch, then take a break and wander the community-centre side of the building. When you want one spot that can carry a whole afternoon, start here.",
+      "facts": [
+        {
+          "label": "Where",
+          "value": "5665 14th Avenue, Markham, ON L3S 3K5"
+        },
+        {
+          "label": "Hours",
+          "value": "Check today's hours on the MPL locations page (seasonal)"
+        },
+        {
+          "label": "Cost",
+          "value": "Free to enter and sit"
+        },
+        {
+          "label": "Good for",
+          "value": "Laptop work, long reading sessions, a full afternoon"
+        },
+        {
+          "label": "Bring",
+          "value": "Headphones and a charger; seating is first-come"
+        },
+        {
+          "label": "Transit/parking",
+          "value": "On 14th Ave east of Kennedy; community-centre parking on site"
+        }
+      ],
+      "tip": "Arrive a little earlier in the day for the best choice of tables. If you need a quieter corner, walk the floor before you settle - the vibe shifts by area.",
+      "links": [
+        {
+          "label": "MPL locations & hours",
+          "url": "https://www.markhampubliclibrary.ca/branches/"
+        },
+        {
+          "label": "Aaniin branch info",
+          "url": "https://markham.bibliocommons.com/locations/AN"
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "rh-central",
+      "num": "02",
+      "name": "Richmond Hill Central Library",
+      "area": "Richmond Hill (Civic Centre)",
+      "badge": "Biggest room",
+      "c1": "#b23a2b",
+      "vibe": "The largest library in Richmond Hill, right by the Civic Centre on Yonge. Big buildings are good for focus because there is room to spread out and disappear into your own work. It's the dependable pick when you want options - different corners for reading, studying, or just sitting with a book for an hour.",
+      "facts": [
+        {
+          "label": "Where",
+          "value": "1 Atkinson Street, Richmond Hill, ON L4C 0H5"
+        },
+        {
+          "label": "Hours",
+          "value": "Check today's hours on the RHPL locations page (seasonal)"
+        },
+        {
+          "label": "Cost",
+          "value": "Free to enter and sit"
+        },
+        {
+          "label": "Good for",
+          "value": "Deep work, studying, browsing shelves between tasks"
+        },
+        {
+          "label": "Bring",
+          "value": "A card if you want to borrow; headphones for focus"
+        },
+        {
+          "label": "Transit/parking",
+          "value": "Near Yonge & Highway 7 / Civic Centre; parking nearby"
+        }
+      ],
+      "tip": "Treat it like a campus library: do one focused block, take a short walk around the Civic Centre area, then come back for a second block.",
+      "links": [
+        {
+          "label": "RHPL locations & hours",
+          "url": "https://www.rhpl.ca/hours-and-locations"
+        },
+        {
+          "label": "Central branch",
+          "url": "https://www.rhpl.ca/hours-and-locations/central-branch"
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "unionville",
+      "num": "03",
+      "name": "Unionville Library",
+      "area": "Unionville (Main St area)",
+      "badge": "Best for a slow read",
+      "c1": "#b23a2b",
+      "vibe": "A small neighbourhood branch a short walk from historic Main Street Unionville. This is the one for an unhurried hour - a book, a notebook, no rush. When the weather is good you can pair it with a stroll through the village and make a whole low-cost outing out of it.",
+      "facts": [
+        {
+          "label": "Where",
+          "value": "15 Library Lane, Unionville, ON L3R 5C4"
+        },
+        {
+          "label": "Hours",
+          "value": "Check today's hours on the MPL locations page (seasonal)"
+        },
+        {
+          "label": "Cost",
+          "value": "Free to enter and sit"
+        },
+        {
+          "label": "Good for",
+          "value": "Reading, journaling, a quiet reset"
+        },
+        {
+          "label": "Bring",
+          "value": "A book or a notebook; keep your setup light"
+        },
+        {
+          "label": "Transit/parking",
+          "value": "Off Main St Unionville; village parking nearby"
+        }
+      ],
+      "tip": "Make it a two-part visit: an hour inside, then a slow loop down Main Street. It's the easiest way to turn a reading break into a small day out.",
+      "links": [
+        {
+          "label": "MPL locations & hours",
+          "url": "https://www.markhampubliclibrary.ca/branches/"
+        },
+        {
+          "label": "Unionville branch info",
+          "url": "https://markham.bibliocommons.com/locations/UV"
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "richmond-green",
+      "num": "04",
+      "name": "Richmond Green Library",
+      "area": "Richmond Hill (Elgin Mills & Leslie)",
+      "badge": "Best change of scenery",
+      "c1": "#b23a2b",
+      "vibe": "Tucked inside the Richmond Green Sports Centre, this branch has a different energy than a standalone library - a little livelier, with the hum of the complex around it. That makes it a nice change of scenery when home feels stale and you want background life without a coffee-shop bill.",
+      "facts": [
+        {
+          "label": "Where",
+          "value": "1 William F. Bell Parkway, Richmond Hill, ON L4S 2T9"
+        },
+        {
+          "label": "Hours",
+          "value": "Check today's hours on the RHPL locations page (seasonal)"
+        },
+        {
+          "label": "Cost",
+          "value": "Free to enter and sit"
+        },
+        {
+          "label": "Good for",
+          "value": "Casual work, reading between errands, a change of scene"
+        },
+        {
+          "label": "Bring",
+          "value": "Headphones if you prefer a quieter bubble"
+        },
+        {
+          "label": "Transit/parking",
+          "value": "Inside Richmond Green Sports Centre; lots of parking"
+        }
+      ],
+      "tip": "Pair it with a walk around the Richmond Green park when you need to clear your head between tasks.",
+      "links": [
+        {
+          "label": "RHPL locations & hours",
+          "url": "https://www.rhpl.ca/hours-and-locations"
+        },
+        {
+          "label": "Richmond Green branch",
+          "url": "https://www.rhpl.ca/hours-and-locations/richmond-green-branch"
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "markham-village",
+      "num": "05",
+      "name": "Markham Village Library",
+      "area": "Markham (Highway 7)",
+      "badge": "Best no-fuss classic",
+      "c1": "#b23a2b",
+      "vibe": "A straightforward, old-school neighbourhood branch on Highway 7. No fuss, no scene - just shelves, tables and a calm place to get something done. When you don't want to overthink it, this is the reliable 'sit down and start' option.",
+      "facts": [
+        {
+          "label": "Where",
+          "value": "6031 Highway 7, Markham, ON L3P 3A7"
+        },
+        {
+          "label": "Hours",
+          "value": "Check today's hours on the MPL locations page (seasonal)"
+        },
+        {
+          "label": "Cost",
+          "value": "Free to enter and sit"
+        },
+        {
+          "label": "Good for",
+          "value": "Focused reading, paperwork, a quiet hour"
+        },
+        {
+          "label": "Bring",
+          "value": "Whatever you're working on - keep it simple"
+        },
+        {
+          "label": "Transit/parking",
+          "value": "On Highway 7 east of Markham Rd; parking on site"
+        }
+      ],
+      "tip": "Use it for the task you've been avoiding. A plain room with a table is often all the motivation you need.",
+      "links": [
+        {
+          "label": "MPL locations & hours",
+          "url": "https://www.markhampubliclibrary.ca/branches/"
+        },
+        {
+          "label": "Markham Village branch info",
+          "url": "https://markham.bibliocommons.com/locations/MV"
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "id": "thornhill-cc",
+      "num": "06",
+      "name": "Thornhill Community Centre Library",
+      "area": "Thornhill (Bayview)",
+      "badge": "Best errand pairing",
+      "c1": "#b23a2b",
+      "vibe": "A Markham Public Library branch inside the Thornhill Community Centre on Bayview. Because it sits in a community centre, it's easy to fold into real life - drop in before or after a swim, a class, or errands nearby. Practical, local, and free.",
+      "facts": [
+        {
+          "label": "Where",
+          "value": "7755 Bayview Avenue, Thornhill, ON L3T 4P1"
+        },
+        {
+          "label": "Hours",
+          "value": "Check today's hours on the MPL locations page (seasonal)"
+        },
+        {
+          "label": "Cost",
+          "value": "Free to enter and sit"
+        },
+        {
+          "label": "Good for",
+          "value": "A quick work block, reading while you wait, errand pairing"
+        },
+        {
+          "label": "Bring",
+          "value": "A small task you can finish in one sitting"
+        },
+        {
+          "label": "Transit/parking",
+          "value": "On Bayview north of John St; community-centre parking"
+        }
+      ],
+      "tip": "Give yourself a single, finishable task before you walk in. An hour in a library chair is perfect for the thing that keeps rolling to tomorrow.",
+      "links": [
+        {
+          "label": "MPL locations & hours",
+          "url": "https://www.markhampubliclibrary.ca/branches/"
+        },
+        {
+          "label": "Thornhill CC branch info",
+          "url": "https://markham.bibliocommons.com/locations/TH"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "make-it-work",
+      "text": "How to make a free seat actually work"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        "**Match the room to the task.** Deep work wants a quiet corner; light reading can handle a livelier room.",
+        "**Bring the basics.** Headphones, a charger and water cover most situations. A library card unlocks borrowing and some extras, but it is not required to sit.",
+        "**Be a good neighbour.** Take calls outside, keep volume low, and pack up your space when you leave.",
+        "**Check hours and holiday closures.** A two-minute look at the official hours page saves a wasted drive.",
+        "**Have a backup.** If your first pick is packed or closed, the next branch is usually a short drive away - that is the perk of having two library systems nearby."
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "h2",
+      "id": "bottom-line",
+      "text": "The bottom line"
+    },
+    {
+      "type": "p",
+      "text": "You don't need a membership or a minimum spend to earn a place to sit and think. Markham and Richmond Hill already have a handful of good rooms that are free, warm, and open to anyone. Pick one that fits the day, bring something to work on, and let a change of table do the rest."
+    },
+    {
+      "type": "quote",
+      "text": "A good third place doesn't ask much of you - just that you show up."
+    },
+    {
+      "type": "sources",
+      "title": "Sources & further reading",
+      "items": [
+        {
+          "label": "Markham Public Library - Locations & hours",
+          "url": "https://www.markhampubliclibrary.ca/branches/"
+        },
+        {
+          "label": "Markham Public Library - Branch locations (details)",
+          "url": "https://markham.bibliocommons.com/locations"
+        },
+        {
+          "label": "Richmond Hill Public Library - Hours & locations",
+          "url": "https://www.rhpl.ca/hours-and-locations"
+        },
+        {
+          "label": "RHPL - Central Library",
+          "url": "https://www.rhpl.ca/hours-and-locations/central-branch"
+        },
+        {
+          "label": "RHPL - Richmond Green Library",
+          "url": "https://www.rhpl.ca/hours-and-locations/richmond-green-branch"
+        }
+      ]
+    }
+  ]
+}
