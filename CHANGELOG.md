@@ -1,18 +1,15 @@
 # Changelog
 
-## 2026-12-15 — Added "The 3-2-1 Backup" how-to post
+## 2026-12-15 — Removed "The 3-2-1 Backup" post (topic to be replaced)
 
 - **Project:** commonplace
 - **Timestamp:** 2026-12-15
-- **Headline:** New how-to post: a plain-English guide to the 3-2-1 backup rule.
-- **Layman:** Added a new blog post that explains a simple, practical way to keep your photos and files safe (keep 3 copies, on 2 kinds of storage, with 1 somewhere else) and the exact steps to set it up in an afternoon. It’s meant to help anyone avoid losing important stuff to a dead laptop, a lost phone, or an accidental delete.
+- **Headline:** Removed the 3-2-1 backup post at user's request (wrong topic); will replace with a better-fit topic.
+- **Layman:** I added a backup-how-to post, but you asked to change the topic, so I took that post back down. No replacement published yet.
 - **Technical:**
-  - Added `posts/the-three-two-one-backup.json` (slug `the-three-two-one-backup`, "How-to No. 07", 2026-12-15, 6 min read, tags How-to/Tech/Backup/Digital Life). Uses existing block types (lead, callout, h2, p, stats, route, ol, checklist, divider, quote, sources) with reputable sources (Backblaze, CISA, Apple, Microsoft).
-  - Appended the post entry to `posts/index.json` (issue 07, `published: true`).
-  - Updated `sw.js`: bumped cache `commonplace-v18` -> `commonplace-v19`, bumped precached asset versions to v18, and added the new post JSON to the precache list. Bumped `index.html` asset query strings to v18 for cache busting.
-- **Verification:**
-  - Python JSON validation: post parses, 20 blocks, all block types supported by `renderBlocks` (`callout, checklist, divider, h2, lead, ol, p, quote, route, sources, stats`); `posts/index.json` parses with 6 entries and no duplicate slug.
-  - `sw.js` contains the new post filename and bumped version; `index.html` references v18 assets.
+  - Removed `posts/the-three-two-one-backup.json` and its entry from `posts/index.json`.
+  - Updated `sw.js`: bumped cache to `commonplace-v20` and removed the post from the precache list.
+- **Verification:** `posts/index.json` parses and references only existing post files (5 posts); the removed slug no longer appears in the index or service worker.
 
 ## 2026-12-08 — Cards: metadata back, summary removed
 

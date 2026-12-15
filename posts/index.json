@@ -109,27 +109,6 @@
       ],
       "file": "posts/twenty-tickets-kanopy-great-courses-markham.json",
       "published": true
-    },
-    {
-      "slug": "the-three-two-one-backup",
-      "issue": "07",
-      "title": "The 3-2-1 Backup: A Small Plan So You Never Lose Your Stuff",
-      "dek": "A backup is not a tech hobby - it is the difference between a bad day and a permanent one. A plain-English guide to the 3-2-1 rule: three copies, two kinds of storage, one somewhere else, and an afternoon to set it up.",
-      "kicker": "How-to No. 07",
-      "date": "2026-12-15",
-      "author": "Andrew",
-      "readMinutes": 6,
-      "tags": [
-        "How-to",
-        "Tech",
-        "Backup",
-        "Digital Life"
-      ],
-      "accent": [
-        "#b23a2b"
-      ],
-      "file": "posts/the-three-two-one-backup.json",
-      "published": true
     }
   ]
 }

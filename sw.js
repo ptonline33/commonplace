@@ -6,7 +6,7 @@
  *  - /api/*: network-only. Cloud posts and claps are live data and should
  *    never be served from a stale cache.
  */
-const VERSION = "commonplace-v19";
+const VERSION = "commonplace-v20";
 const SHELL = [
   "./",
   "index.html",
@@ -33,8 +33,7 @@ const SHELL = [
   "posts/one-fare-end-to-end-501-queen.json",
   "posts/the-quiet-download.json",
   "posts/sauna-cold-plunge-markham-richmond-hill.json",
-  "posts/twenty-tickets-kanopy-great-courses-markham.json",
-  "posts/the-three-two-one-backup.json"
+  "posts/twenty-tickets-kanopy-great-courses-markham.json"
 ];
 
 self.addEventListener("install", (event) => {
