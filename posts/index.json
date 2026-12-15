@@ -14,8 +14,15 @@
       "date": "2026-11-09",
       "author": "Andrew",
       "readMinutes": 12,
-      "tags": ["Field Guide", "GTA", "Toronto", "Pool Halls"],
-      "accent": ["#b23a2b"],
+      "tags": [
+        "Field Guide",
+        "GTA",
+        "Toronto",
+        "Pool Halls"
+      ],
+      "accent": [
+        "#b23a2b"
+      ],
       "file": "posts/best-pool-halls-gta.json",
       "published": true
     },
@@ -28,8 +35,15 @@
       "date": "2026-11-10",
       "author": "Andrew",
       "readMinutes": 9,
-      "tags": ["City Notes", "Toronto", "Transit", "Slow Travel"],
-      "accent": ["#b23a2b"],
+      "tags": [
+        "City Notes",
+        "Toronto",
+        "Transit",
+        "Slow Travel"
+      ],
+      "accent": [
+        "#b23a2b"
+      ],
       "file": "posts/one-fare-end-to-end-501-queen.json",
       "published": true
     },
@@ -42,8 +56,15 @@
       "date": "2026-11-12",
       "author": "Andrew",
       "readMinutes": 8,
-      "tags": ["How-to", "Networking", "Privacy", "Self-hosting"],
-      "accent": ["#b23a2b"],
+      "tags": [
+        "How-to",
+        "Networking",
+        "Privacy",
+        "Self-hosting"
+      ],
+      "accent": [
+        "#b23a2b"
+      ],
       "file": "posts/the-quiet-download.json",
       "published": true
     },
@@ -56,8 +77,15 @@
       "date": "2026-12-08",
       "author": "Andrew",
       "readMinutes": 11,
-      "tags": ["Field Guide", "Wellness", "Markham", "Richmond Hill"],
-      "accent": ["#b23a2b"],
+      "tags": [
+        "Field Guide",
+        "Wellness",
+        "Markham",
+        "Richmond Hill"
+      ],
+      "accent": [
+        "#b23a2b"
+      ],
       "file": "posts/sauna-cold-plunge-markham-richmond-hill.json",
       "published": true
     },
@@ -70,9 +98,37 @@
       "date": "2026-12-08",
       "author": "Andrew",
       "readMinutes": 14,
-      "tags": ["Field Guide", "Kanopy", "Learning", "Markham"],
-      "accent": ["#b23a2b"],
+      "tags": [
+        "Field Guide",
+        "Kanopy",
+        "Learning",
+        "Markham"
+      ],
+      "accent": [
+        "#b23a2b"
+      ],
       "file": "posts/twenty-tickets-kanopy-great-courses-markham.json",
+      "published": true
+    },
+    {
+      "slug": "the-three-two-one-backup",
+      "issue": "07",
+      "title": "The 3-2-1 Backup: A Small Plan So You Never Lose Your Stuff",
+      "dek": "A backup is not a tech hobby - it is the difference between a bad day and a permanent one. A plain-English guide to the 3-2-1 rule: three copies, two kinds of storage, one somewhere else, and an afternoon to set it up.",
+      "kicker": "How-to No. 07",
+      "date": "2026-12-15",
+      "author": "Andrew",
+      "readMinutes": 6,
+      "tags": [
+        "How-to",
+        "Tech",
+        "Backup",
+        "Digital Life"
+      ],
+      "accent": [
+        "#b23a2b"
+      ],
+      "file": "posts/the-three-two-one-backup.json",
       "published": true
     }
   ]

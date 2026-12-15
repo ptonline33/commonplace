@@ -1,0 +1,149 @@
+{
+  "slug": "the-three-two-one-backup",
+  "title": "The 3-2-1 Backup: A Small Plan So You Never Lose Your Stuff",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Most people do not lose their photos, documents and messages to a dramatic hack. They lose them to an ordinary Tuesday: a laptop that will not turn on, a phone dropped in a lake, a hard drive that quietly dies, or a mistyped delete. A backup is not a tech hobby - it is the difference between a bad day and a permanent one. The good news is that a solid plan is small enough to set up in an afternoon."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "icon": "✓",
+      "title": "The short version",
+      "text": "Keep **3** copies of anything you care about, on **2** different kinds of storage, with **1** copy somewhere else. That is the 3-2-1 rule, and it has survived every new gadget for a reason: it assumes that things fail, because they do."
+    },
+    {
+      "type": "h2",
+      "id": "why-one-copy-is-not-enough",
+      "text": "Why one copy is not enough"
+    },
+    {
+      "type": "p",
+      "text": "A file that lives in only one place is not stored - it is waiting. Sync is also not the same as backup: if you delete a photo on your phone and the deletion syncs to the cloud, the cloud has faithfully deleted it too. A real backup is a **separate copy** that survives mistakes, failures and bad luck."
+    },
+    {
+      "type": "stats",
+      "items": [
+        {
+          "value": "3",
+          "label": "copies of what matters"
+        },
+        {
+          "value": "2",
+          "label": "different kinds of storage"
+        },
+        {
+          "value": "1",
+          "label": "copy kept somewhere else"
+        },
+        {
+          "value": "1x",
+          "label": "an afternoon to set it up"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "the-rule",
+      "text": "The 3-2-1 rule, in plain language"
+    },
+    {
+      "type": "route",
+      "title": "Three copies, two kinds, one elsewhere",
+      "stops": [
+        "**Copy 1 - the one you use.** The files on your laptop or phone. This is the working copy, not the backup.",
+        "**Copy 2 - nearby, on something different.** An external hard drive or SSD plugged in for regular backups. \"Different\" matters: two folders on the same drive are one failure away from zero.",
+        "**Copy 3 - somewhere else.** A cloud backup, or a drive kept at a friend's place or a desk drawer at work. This is the one that survives a fire, theft or a dead laptop bag."
+      ],
+      "note": "The rule is about independence. Each copy should be able to fail on its own without taking the others with it."
+    },
+    {
+      "type": "h2",
+      "id": "a-simple-setup",
+      "text": "A setup that works for normal people"
+    },
+    {
+      "type": "p",
+      "text": "You do not need a server rack. A boring, automatic setup beats a clever one you forget to run. Here is a plan that fits most people."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Pick what actually matters.** Photos, documents, desktop, and anything you would be sick to lose. You can skip apps and the operating system - those can be reinstalled.",
+        "**Turn on one cloud backup.** iCloud, Google One, OneDrive, or a dedicated backup like Backblaze. Turn it on, confirm it is running, and let it handle the offsite copy automatically.",
+        "**Add one local backup.** Plug in an external drive and use Time Machine (Mac) or File History / Windows Backup (Windows). Set it to run on a schedule so you never have to remember.",
+        "**Check that it actually ran.** Open the backup app and look for a recent date and a real file count. A backup you have never checked is a hope, not a plan."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "icon": "!",
+      "title": "Sync is not backup",
+      "text": "iCloud Drive, Google Drive and Dropbox keep devices in sync - which means a bad delete or a ransomware-encrypted file can sync everywhere. Pair sync with a versioned backup that keeps older copies you can roll back to."
+    },
+    {
+      "type": "h2",
+      "id": "make-it-stick",
+      "text": "Make it stick (and make it restorable)"
+    },
+    {
+      "type": "checklist",
+      "items": [
+        "**Automate it.** If it depends on memory, it will stop happening. Scheduled backups run even when you are busy.",
+        "**Keep some history.** Versioned backups let you recover last Tuesday's file, not just today's broken one.",
+        "**Do a test restore once.** Pull one photo and one document back from your backup. The only backup that counts is one you have successfully restored.",
+        "**Protect the backup itself.** Use a strong password and two-factor authentication on your cloud account, and encrypt the external drive if it might travel.",
+        "**Revisit it twice a year.** New phone, new laptop, new folder of photos - make sure the new stuff is actually covered."
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "level-up",
+      "text": "If you want to go one step further"
+    },
+    {
+      "type": "p",
+      "text": "People who take backups seriously sometimes add two more ideas to 3-2-1. Keep **1** copy offline or immutable (so ransomware cannot reach it), and aim for **0** errors by checking your restores. You do not need this on day one. Get 3-2-1 working first; the fancy version can wait."
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "h2",
+      "id": "bottom-line",
+      "text": "The bottom line"
+    },
+    {
+      "type": "p",
+      "text": "You do not need to back up everything perfectly. You just need the things you love to exist in more than one place. Set up one cloud backup, one local backup, and a calendar reminder to test a restore. Future-you - the one holding a dead laptop - will be very glad you did."
+    },
+    {
+      "type": "quote",
+      "text": "A backup you have never restored is just a feeling."
+    },
+    {
+      "type": "sources",
+      "title": "Sources & further reading",
+      "items": [
+        {
+          "label": "Backblaze - The 3-2-1 Backup Strategy",
+          "url": "https://www.backblaze.com/blog/the-3-2-1-backup-strategy/"
+        },
+        {
+          "label": "CISA - Back up your data (US Cybersecurity & Infrastructure Security Agency)",
+          "url": "https://www.cisa.gov/topics/cybersecurity-best-practices/protecting-your-data"
+        },
+        {
+          "label": "Apple - Back up your Mac with Time Machine",
+          "url": "https://support.apple.com/en-us/104984"
+        },
+        {
+          "label": "Microsoft - Back up your Windows PC",
+          "url": "https://support.microsoft.com/en-us/windows/back-up-your-windows-pc-87a81f8a-78fa-456e-b521-ac0560e32338"
+        }
+      ]
+    }
+  ]
+}

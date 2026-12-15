@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-15 — Added "The 3-2-1 Backup" how-to post
+
+- **Project:** commonplace
+- **Timestamp:** 2026-12-15
+- **Headline:** New how-to post: a plain-English guide to the 3-2-1 backup rule.
+- **Layman:** Added a new blog post that explains a simple, practical way to keep your photos and files safe (keep 3 copies, on 2 kinds of storage, with 1 somewhere else) and the exact steps to set it up in an afternoon. It’s meant to help anyone avoid losing important stuff to a dead laptop, a lost phone, or an accidental delete.
+- **Technical:**
+  - Added `posts/the-three-two-one-backup.json` (slug `the-three-two-one-backup`, "How-to No. 07", 2026-12-15, 6 min read, tags How-to/Tech/Backup/Digital Life). Uses existing block types (lead, callout, h2, p, stats, route, ol, checklist, divider, quote, sources) with reputable sources (Backblaze, CISA, Apple, Microsoft).
+  - Appended the post entry to `posts/index.json` (issue 07, `published: true`).
+  - Updated `sw.js`: bumped cache `commonplace-v18` -> `commonplace-v19`, bumped precached asset versions to v18, and added the new post JSON to the precache list. Bumped `index.html` asset query strings to v18 for cache busting.
+- **Verification:**
+  - Python JSON validation: post parses, 20 blocks, all block types supported by `renderBlocks` (`callout, checklist, divider, h2, lead, ol, p, quote, route, sources, stats`); `posts/index.json` parses with 6 entries and no duplicate slug.
+  - `sw.js` contains the new post filename and bumped version; `index.html` references v18 assets.
+
 ## 2026-12-08 — Cards: metadata back, summary removed
 
 - Post cards now show the issue/date/read-time line and the title, without the summary paragraph. This is handled in the card renderer, so every existing and future post follows it automatically. Bumped `VERSION` to `commonplace-v17`.
