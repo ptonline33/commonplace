@@ -4,7 +4,7 @@
   "blocks": [
     {
       "type": "lead",
-      "text": "Sometimes you just need a table that is not your kitchen table. A **third place** - somewhere that is neither home nor work - makes it easier to read, think, or get through a laptop session without buying your right to sit there. In Markham and Richmond Hill, the best version of this is hiding in plain sight: the public library. This is a practical guide to the free, no-cover spots worth settling into, and how to pick the right one for the kind of day you are having."
+      "text": "Sometimes you just need a table that is not your kitchen table. A **third place** - somewhere that is neither home nor work - makes it easier to read, think, or get through a laptop session without buying your right to sit there. In Markham and Richmond Hill, the best version of this is hiding in plain sight: the public library. This is a practical guide to the free, no-cover spots worth settling into - plus one civic-space option when you just need a quick seat - and how to pick the right one for the kind of day you are having."
     },
     {
       "type": "p",
@@ -16,6 +16,27 @@
       "icon": "!",
       "title": "Check hours before you go",
       "text": "Branch hours shift by season, holiday and renovation. The addresses and links below are real, but always confirm today's hours on the official locations page before you make the trip."
+    },
+    {
+      "type": "h2",
+      "id": "quick-pick",
+      "text": "Pick based on your day"
+    },
+    {
+      "type": "p",
+      "text": "Not sure where to go? Start here."
+    },
+    {
+      "type": "route",
+      "title": "A fast chooser",
+      "stops": [
+        "**Got 60 minutes and need to focus?** Head to Markham Village Library (no-fuss, settle in fast) or Richmond Hill Central Library (lots of room to spread out).",
+        "**Settling in for a long laptop session?** Aaniin Library is the best all-day setup - arrive early for the best table choice.",
+        "**Need a quiet reset with a book?** Unionville Library for a slow hour, then a stroll down Main Street.",
+        "**Want a change of scenery (a bit of background life)?** Richmond Green Library inside the sports centre.",
+        "**Out running errands and need a quick sit-down?** Thornhill Community Centre Library, or Markham Civic Centre if you're near downtown Markham on a weekday."
+      ],
+      "note": "When in doubt: pick the closest library, bring headphones, and give yourself one small task to finish."
     },
     {
       "type": "h2",
@@ -337,6 +358,65 @@
           "url": "https://markham.bibliocommons.com/locations/TH"
         }
       ]
+    },
+    {
+      "type": "h2",
+      "id": "beyond-libraries",
+      "text": "Also worth knowing (beyond libraries)"
+    },
+    {
+      "type": "p",
+      "text": "Libraries are the most reliable free seats around - quiet, meant for lingering, and truly no-cover. But if you're already out, a public civic space can work in a pinch. The key caveat: these are **public buildings, not lounges**. They're good for a short, respectful sit; they aren't built for camping out with a laptop all afternoon."
+    },
+    {
+      "type": "venue",
+      "id": "markham-civic-centre",
+      "num": "07",
+      "name": "Markham Civic Centre (City Hall)",
+      "area": "Markham (Town Centre Blvd)",
+      "badge": "Best quick weekday perch",
+      "c1": "#b23a2b",
+      "vibe": "Markham's City Hall has a public atrium/lobby area in the middle of the downtown Markham core. It's not a library and it's not trying to be - think of it as a clean, free place to sit for a few minutes between errands, look over your notes, or regroup before your next stop. Because it's a working civic building, the vibe is come-and-go, not settle-in.",
+      "facts": [
+        {
+          "label": "Where",
+          "value": "101 Town Centre Boulevard, Markham, ON L3R 9W3"
+        },
+        {
+          "label": "Hours",
+          "value": "Mon-Fri 8:30 AM-4:30 PM (closed weekends/holidays); confirm on markham.ca"
+        },
+        {
+          "label": "Cost",
+          "value": "Free (public building)"
+        },
+        {
+          "label": "Good for",
+          "value": "A short sit between errands, a quick reset, reviewing notes"
+        },
+        {
+          "label": "Keep in mind",
+          "value": "Civic building - not a workspace; limited seating; weekday daytime only"
+        },
+        {
+          "label": "Transit/parking",
+          "value": "Downtown Markham / Highway 7 & Warden area"
+        }
+      ],
+      "tip": "Use this as a backup, not a destination. If you need real focus or a longer stay, one of the libraries above will serve you far better.",
+      "links": [
+        {
+          "label": "Markham Civic Centre (City Hall)",
+          "url": "https://www.markham.ca/about-city-markham/city-hall"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "note",
+      "icon": "i",
+      "title": "A note on malls and cafes",
+      "text": "Malls and coffee shops can work as seats, but they're commercial spaces - a mall food court expects you're a customer, and a cafe's unspoken rule is to buy something. This guide sticks to places that are genuinely free to use with no cover. When in doubt, the library is the sure bet."
     },
     {
       "type": "h2",

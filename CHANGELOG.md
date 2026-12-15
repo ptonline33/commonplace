@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-15 — Tweaked "Third Places, No Cover" angle (quick-picker + beyond libraries)
+
+- **Project:** commonplace
+- **Timestamp:** 2026-12-15
+- **Headline:** Refined the third-places guide with a day-based quick picker and a non-library option.
+- **Layman:** Updated the free-places post so it's easier to use: there's now a quick "pick based on your day" chooser near the top, plus a small "beyond libraries" note with a confirmed public civic-space backup (Markham Civic Centre) and a clear caveat that libraries remain the best no-cover spots.
+- **Technical:**
+  - `posts/third-places-no-cover-markham.json`: added a "Pick based on your day" route block (quick chooser) and a "Also worth knowing (beyond libraries)" section with a `venue` entry for Markham Civic Centre (101 Town Centre Blvd, Markham; Mon-Fri 8:30 AM-4:30 PM per markham.ca) and a note clarifying malls/cafes aren't truly no-cover. Softened lead to mention the civic backup.
+  - `posts/index.json`: updated dek to reflect quick-picker + civic backup; bumped readMinutes to 8.
+  - `sw.js`: bumped cache `commonplace-v21` -> `commonplace-v22` so clients fetch the revised post.
+- **Verification:**
+  - JSON validation: post/index parse; all block types supported (`route`, `venue`, `callout` etc.); index slug/file consistent.
+  - Markham Civic Centre address/hours confirmed via markham.ca City Hall page.
+
 ## 2026-12-15 — Added "Third Places, No Cover" field guide (Markham/Richmond Hill)
 
 - **Project:** commonplace
